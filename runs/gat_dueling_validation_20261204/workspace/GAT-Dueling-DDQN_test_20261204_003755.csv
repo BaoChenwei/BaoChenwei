@@ -1,0 +1,3 @@
+Algorithm,Phase,Network_Load,Trial,Time_Steps,Delivered_Packets,Generated_Packets,Delivery_Rate,Avg_Delivery_Time,Throughput_Packets_Per_Step,Delay_Definition
+GAT-Dueling-DDQN,test,100,1,5,0,100,0.0,nan,0.0,legacy_packet_time_accumulator
+GAT-Dueling-DDQN,test,150,1,5,1,151,0.006622516556291391,15.0,0.2,legacy_packet_time_accumulator

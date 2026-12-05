@@ -1,0 +1,50 @@
+[
+  {
+    "figure": "comparison_Avg_Delivery_Time",
+    "collision_exit": 0,
+    "text_exit": 0,
+    "alignment": "not applicable: single panel"
+  },
+  {
+    "figure": "comparison_Avg_Queue_Length",
+    "collision_exit": 0,
+    "text_exit": 0,
+    "alignment": "not applicable: single panel"
+  },
+  {
+    "figure": "comparison_Delivery_Rate",
+    "collision_exit": 0,
+    "text_exit": 0,
+    "alignment": "not applicable: single panel"
+  },
+  {
+    "figure": "comparison_Max_Queue_Length",
+    "collision_exit": 0,
+    "text_exit": 0,
+    "alignment": "not applicable: single panel"
+  },
+  {
+    "figure": "comparison_Node_Congestion_Percent",
+    "collision_exit": 0,
+    "text_exit": 0,
+    "alignment": "not applicable: single panel"
+  },
+  {
+    "figure": "comparison_Rejections_Per_Packet",
+    "collision_exit": 0,
+    "text_exit": 0,
+    "alignment": "not applicable: single panel"
+  },
+  {
+    "figure": "comparison_Throughput_Packets_Per_Step",
+    "collision_exit": 0,
+    "text_exit": 0,
+    "alignment": "not applicable: single panel"
+  },
+  {
+    "figure": "comparison_train_reward",
+    "collision_exit": 0,
+    "text_exit": 0,
+    "alignment": "not applicable: single panel"
+  }
+]

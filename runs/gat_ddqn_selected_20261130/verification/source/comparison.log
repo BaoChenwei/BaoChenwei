@@ -1,0 +1,193 @@
+
+================================================================================
+设备信息 (Device Information)
+================================================================================
+PyTorch版本: 2.6.0+cu124
+PyTorch编译的CUDA版本: 12.4
+✓ nvidia-smi可用（NVIDIA驱动已安装）
+  系统CUDA版本: | NVIDIA-SMI 572.83                 Driver Version: 572.83         CUDA Version: 12.8     |
+
+✗ CUDA可用: 否
+使用设备: CPU
+CPU线程数: 1
+
+诊断信息:
+  PyTorch无法检测到CUDA
+  PyTorch版本: 2.6.0+cu124, CUDA版本: 12.4
+    系统CUDA版本: | NVIDIA-SMI 572.83                 Driver Version: 572.83         CUDA Version: 12.8     |
+
+环境变量 CUDA_VISIBLE_DEVICES: 未设置
+================================================================================
+
+  已设置中文字体: SimSun
+  已设置英文字体: Times New Roman
+================================================================================
+算法对比系统
+将依次运行: DQN、DDQN、GAT-DDQN
+================================================================================
+开始时间: 2026-11-30 20:56:43
+
+================================================================================
+开始运行算法: DQN
+================================================================================
+
+训练结果将保存到: DQN_20261130_205644.csv
+Environment reset
+  初始化奖励计算成功
+
+开始训练 DQN...
+  配置信息:
+    - 训练轮数: 1
+    - 每轮最大时间步: 40
+    - 网络节点数: 66
+    - 批次大小: 4
+    - 使用GAT: 0
+    - 计算设备: CPU
+---------- DQN Episode: 1/1 ----------
+  Episode 1 开始时间: 20:56:44
+  Time step    1/40 | 已用时间: 0.0s | 交付:     0 | Epsilon: 0.7000
+  开始执行第一个时间步的 updateWhole...
+  Time step    5/40 | 已用时间: 0.0s | 交付:     0 | Epsilon: 0.6162
+  Time step   10/40 | 已用时间: 0.1s | 交付:     0 | Epsilon: 0.4776
+  Time step   15/40 | 已用时间: 0.1s | 交付:     0 | Epsilon: 0.4029
+  Time step   20/40 | 已用时间: 0.1s | 交付:     1 | Epsilon: 0.3258
+  Time step   25/40 | 已用时间: 0.1s | 交付:     1 | Epsilon: 0.2635
+  Time step   30/40 | 已用时间: 0.2s | 交付:     1 | Epsilon: 0.2130
+  Time step   35/40 | 已用时间: 0.3s | 交付:     1 | Epsilon: 0.1723
+  Time step   40/40 | 已用时间: 0.3s | 交付:     1 | Epsilon: 0.1393
+  Episode 1 完成时间: 20:56:45 | 耗时: 0.36 秒 (0.01 分钟)
+  回合累计奖励: 24135.00 | 平均转发奖励: 59.5926
+avg deliv time: 35.0
+Episode 1 | 交付: 1/56 | 平均交付时间: 35.00 步 | Epsilon: 0.133509
+Environment reset
+
+DQN 训练完成！
+
+开始测试 DQN...
+负载测试记录将保存到: D:\Intelligent-Inter-Satellite-Routing-main\DDQN-Project-Doctor\runs\gat_ddqn_selected_20261130\verification\source\DQN_test_20261130_205644.csv
+  测试负载: 48
+Environment reset
+DQN 测试完成！
+
+
+================================================================================
+开始运行算法: DDQN
+================================================================================
+
+训练结果将保存到: DDQN_20261130_205645.csv
+Environment reset
+  初始化奖励计算成功
+
+开始训练 DDQN...
+  配置信息:
+    - 训练轮数: 1
+    - 每轮最大时间步: 40
+    - 网络节点数: 66
+    - 批次大小: 4
+    - 使用GAT: 0
+    - 计算设备: CPU
+---------- DDQN Episode: 1/1 ----------
+  Episode 1 开始时间: 20:56:45
+  Time step    1/40 | 已用时间: 0.0s | 交付:     0 | Epsilon: 0.7000
+  开始执行第一个时间步的 updateWhole...
+  Time step    5/40 | 已用时间: 0.0s | 交付:     0 | Epsilon: 0.6162
+  Time step   10/40 | 已用时间: 0.0s | 交付:     0 | Epsilon: 0.4776
+  Time step   15/40 | 已用时间: 0.0s | 交付:     0 | Epsilon: 0.4029
+  Time step   20/40 | 已用时间: 0.1s | 交付:     1 | Epsilon: 0.3258
+  Time step   25/40 | 已用时间: 0.1s | 交付:     1 | Epsilon: 0.2635
+  Time step   30/40 | 已用时间: 0.2s | 交付:     1 | Epsilon: 0.2130
+  Time step   35/40 | 已用时间: 0.3s | 交付:     1 | Epsilon: 0.1723
+  Time step   40/40 | 已用时间: 0.3s | 交付:     1 | Epsilon: 0.1393
+  Episode 1 完成时间: 20:56:46 | 耗时: 0.36 秒 (0.01 分钟)
+  回合累计奖励: 24135.00 | 平均转发奖励: 59.5926
+avg deliv time: 35.0
+Episode 1 | 交付: 1/56 | 平均交付时间: 35.00 步 | Epsilon: 0.133509
+Environment reset
+
+DDQN 训练完成！
+
+开始测试 DDQN...
+负载测试记录将保存到: D:\Intelligent-Inter-Satellite-Routing-main\DDQN-Project-Doctor\runs\gat_ddqn_selected_20261130\verification\source\DDQN_test_20261130_205645.csv
+  测试负载: 48
+Environment reset
+DDQN 测试完成！
+
+
+================================================================================
+开始运行算法: GAT-DDQN
+================================================================================
+
+训练结果将保存到: GAT-DDQN_20261130_205646.csv
+Environment reset
+  网络节点数: 66
+  批次大小: 4
+  GAT网络内存估算: ~0.02 MB (邻接矩阵)
+  邻接矩阵形状: (66, 66), 节点数: 66
+  初始化奖励计算成功
+
+开始训练 GAT-DDQN...
+  配置信息:
+    - 训练轮数: 1
+    - 每轮最大时间步: 40
+    - 网络节点数: 66
+    - 批次大小: 4
+    - 使用GAT: 1
+    - GAT网络数量: 66 (每个节点一个)
+    - 预计每个时间步耗时: 可能较长（取决于网络规模）
+    - 计算设备: CPU
+---------- GAT-DDQN Episode: 1/1 ----------
+  Episode 1 开始时间: 20:56:47
+  Time step    1/40 | 已用时间: 0.0s | 交付:     0 | Epsilon: 0.7000
+  开始执行第一个时间步的 updateWhole...
+  Time step    5/40 | 已用时间: 0.0s | 交付:     1 | Epsilon: 0.6162
+  Time step   10/40 | 已用时间: 0.1s | 交付:     1 | Epsilon: 0.5199
+  Time step   15/40 | 已用时间: 0.2s | 交付:     1 | Epsilon: 0.4204
+  Time step   20/40 | 已用时间: 0.4s | 交付:     2 | Epsilon: 0.3547
+  Time step   25/40 | 已用时间: 0.7s | 交付:     3 | Epsilon: 0.2868
+  Time step   30/40 | 已用时间: 1.2s | 交付:     3 | Epsilon: 0.2319
+  Time step   35/40 | 已用时间: 1.7s | 交付:     3 | Epsilon: 0.1876
+  Time step   40/40 | 已用时间: 2.3s | 交付:     3 | Epsilon: 0.1517
+  Episode 1 完成时间: 20:56:49 | 耗时: 2.37 秒 (0.04 分钟)
+  回合累计奖励: 23893.00 | 平均转发奖励: 66.1856
+avg deliv time: 24.666666666666668
+Episode 1 | 交付: 3/56 | 平均交付时间: 24.67 步 | Epsilon: 0.145350
+Environment reset
+
+GAT-DDQN 训练完成！
+
+开始测试 GAT-DDQN...
+负载测试记录将保存到: D:\Intelligent-Inter-Satellite-Routing-main\DDQN-Project-Doctor\runs\gat_ddqn_selected_20261130\verification\source\GAT-DDQN_test_20261130_205646.csv
+  测试负载: 48
+Environment reset
+GAT-DDQN 测试完成！
+
+
+生成对比图表...
+  ✓ 平均交付时间对比图已保存: comparison_avg_deliv_20261130_205643.png
+  ✓ 最大队列长度对比图已保存: comparison_maxNumPkts_20261130_205643.png
+  ✓ 算法对比：平均队列长度 vs 网络负载已保存: comparison_avg_q_len_20261130_205643.png
+  ✓ 算法对比：节点拥塞率 vs 网络负载已保存: comparison_avg_perc_at_capacity_20261130_205643.png
+  ✓ 算法对比：拒绝率 vs 网络负载已保存: comparison_rejection_rate_20261130_205643.png
+  ✓ 平均决策时间对比图已保存: comparison_decision_time_20261130_205643.png
+  ✓ 训练过程平均交付时间对比图已保存: comparison_train_avg_deliv_20261130_205643.png
+  ✓ 模型输出变化诊断图已保存: comparison_train_output_change_20261130_205643.png
+
+所有对比图表已生成完成！
+对比数据已保存到 comparison/ 目录（包含 .npy 和 .png 文件，时间戳: 20261130_205643）
+
+已恢复原始配置文件 Setting.json
+
+================================================================================
+算法对比完成！
+总耗时: 0.17 分钟 (9.98 秒)
+开始时间: 2026-11-30 20:56:43
+结束时间: 2026-11-30 20:56:53
+================================================================================
+
+简要对比结果（测试阶段平均交付时间）:
+  DQN         : 24.00 时间步
+  DDQN        : 24.00 时间步
+  GAT-DDQN    : 14.00 时间步
+
+对比图表已保存到: plots/comparison/
+对比数据已保存到: plots/comparison/

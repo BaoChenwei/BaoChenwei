@@ -1,0 +1,31 @@
+{
+  "source": "CelesTrak NORAD GP Starlink group",
+  "source_url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=starlink&FORMAT=tle",
+  "downloaded_utc": "2026-11-30T18:05:33.676002+00:00",
+  "client_download_date": "2026-12-01",
+  "full_tle_file": "starlink.tle",
+  "full_tle_count": 10576,
+  "full_tle_sha256": "23ce9f1ba2e99d9e1926e90eda595efa12dceef8bd888e400827bcc6ac85e205",
+  "latest_epoch_day_utc": "2026-11-30",
+  "single_day_file": "starlink_epoch_2026-11-30.tle",
+  "single_day_tle_count": 7846,
+  "single_day_sha256": "93534a2de9e52ac5061c11fd9ce0fd5901d508276ad5759aef1880c1071e25dd",
+  "epoch_min_utc": "2026-11-19T14:27:04.000896+00:00",
+  "epoch_max_utc": "2026-11-30T14:00:01.999007+00:00",
+  "epoch_day_counts": {
+    "2026-11-19": 1,
+    "2026-11-26": 7,
+    "2026-11-27": 159,
+    "2026-11-28": 319,
+    "2026-11-29": 2244,
+    "2026-11-30": 7846
+  },
+  "selection_rule": "Retain latest downloaded element sets with epoch UTC date equal to the newest date in the response; not a historical all-updates archive",
+  "tle_checksum_errors": 0,
+  "unique_norad_ids": 10576,
+  "sgp4_own_epoch_errors": [],
+  "modern_format": {
+    "download_error": "HTTP Error 403: Forbidden",
+    "source_url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=starlink&FORMAT=json"
+  }
+}

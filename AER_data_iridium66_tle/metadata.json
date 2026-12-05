@@ -1,0 +1,61 @@
+{
+  "dataset": "Iridium TLE-propagated geometric ISL candidates",
+  "source_tle_path": "D:\\\u4f4e\u8f68\u536b\u661f\u8def\u7531\u7b97\u6cd5\\code\\constellations\\iridium66_selected.tle",
+  "source_tle_sha256": "a0a0b83f4601937b4d3cf89bdde26ac70b7fea3ea2ac9df1b676f578dbc51245",
+  "source_provenance": "User supplied TLE; publisher provenance not independently verified",
+  "satellites": 66,
+  "tle_checksums_valid": true,
+  "tle_epoch_min_utc": "2026-11-22T04:38:26.926079+00:00",
+  "tle_epoch_max_utc": "2026-11-24T01:20:10.275071+00:00",
+  "start_utc": "2026-11-24T01:21:00+00:00",
+  "end_utc": "2026-11-24T02:21:00+00:00",
+  "default_start_rule": "First whole UTC minute at or after the latest TLE epoch",
+  "snapshot_interval_seconds": 120,
+  "duration_seconds": 3600,
+  "snapshots": 31,
+  "includes_start_and_end": true,
+  "file_mapping": "result{k}.csv is start_utc + (k-1)*snapshot_interval_seconds",
+  "propagator": "SGP4",
+  "gravity_model": "WGS72",
+  "coordinate_frame": "TEME",
+  "numpy_version": "2.2.4",
+  "sgp4_version": "2.25",
+  "node_order": "Original TLE file order; see node_mapping.csv",
+  "matrix_value": "Euclidean link distance in meters, 0 for absent links or diagonal",
+  "csv_format": "66x66, no headers, comma-separated, 6 decimal places",
+  "link_rule": "All satellite pairs passing range and spherical Earth clearance tests",
+  "maximum_link_distance_km": 5000.0,
+  "earth_sphere_radius_m": 6378135.0,
+  "minimum_clearance_km": 80.0,
+  "visibility_rule": "Every point on straight link segment has radius >= Earth radius + clearance",
+  "limitations": [
+    "Predicted positions from supplied TLE, not measured trajectories",
+    "Candidate visibility graph, not actual active Iridium ISLs",
+    "No four-terminal/degree cap, plane/seam/polar handover constraints, antenna pointing or RF budget",
+    "No ground stations, traffic, delays or automatic simulator integration"
+  ],
+  "edge_count_range": [
+    304,
+    317
+  ],
+  "degree_range": [
+    6,
+    15
+  ],
+  "all_snapshots_connected": true,
+  "states_npz_shapes": {
+    "positions_m": [
+      31,
+      66,
+      3
+    ],
+    "velocities_m_s": [
+      31,
+      66,
+      3
+    ]
+  },
+  "references": [
+    "https://github.com/brandon-rhodes/python-sgp4"
+  ]
+}

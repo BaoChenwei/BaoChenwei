@@ -1,0 +1,58 @@
+{
+  "distance_input": "D:\\Intelligent-Inter-Satellite-Routing-main\\DDQN-Project-Doctor\\AER_data\\result1.csv",
+  "distance_sha256": "04153f657944109e106a55d80fe9792df59b9a8711cb9bd6b0c40d8fd38a2a25",
+  "nodes": 66,
+  "directed_links": 264,
+  "config": {
+    "packet_bits": 10000,
+    "bandwidth_hz": 200000000,
+    "system_noise_temperature_k": 300,
+    "boltzmann_dbw_per_k_hz": -228.6,
+    "carrier_frequency_hz": 20000000000,
+    "total_satellite_power_w": 120,
+    "maximum_beam_power_w": 60,
+    "satellite_transmit_gain_dbi": 40,
+    "satellite_receive_gain_dbi": 40,
+    "user_receive_gain_dbi": 50,
+    "additional_loss_db": 0,
+    "rate_efficiency": 1
+  },
+  "noise_power_w": 8.28230558761732e-13,
+  "noise_power_dbm": -90.81848749616356,
+  "assumptions": [
+    "Input distances are meters; positive off-diagonal entries are links.",
+    "40 dBi receiver gain is used for satellite links; 50 dBi is reserved for user links.",
+    "200 MHz is per link; interference is ignored; 300 K is total system noise temperature.",
+    "Power is reserved equally across all available outgoing links, capped at 60 W per beam.",
+    "Unused beam power is not redistributed; this is a feasible static allocation, not a power optimizer.",
+    "Additional loss is explicitly configured; zero is an ideal free-space assumption.",
+    "Rate efficiency 1 means an ideal Shannon upper bound, not a guaranteed hardware rate.",
+    "Base link delay excludes queueing and node processing; durations are continuous seconds.",
+    "Directed rates can differ because source satellites have different outgoing degrees.",
+    "The routing simulator has not been migrated to this physical clock."
+  ],
+  "distance_m_range": [
+    658430.0,
+    5614000.0
+  ],
+  "snr_db_range": [
+    22.13586874222878,
+    40.75112470051522
+  ],
+  "propagation_delay_s_range": [
+    0.0021962860720131927,
+    0.018726288304424257
+  ],
+  "transmission_delay_s_range": [
+    3.69348452824571e-06,
+    6.791474055773625e-06
+  ],
+  "base_link_delay_s_range": [
+    0.0021999795565414383,
+    0.01873307977848003
+  ],
+  "rate_bps_range": [
+    1472434396.1085613,
+    2707470391.042815
+  ]
+}

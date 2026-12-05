@@ -1,0 +1,32 @@
+{
+  "source": "starlink_epoch_2026-11-30.tle",
+  "total": 7846,
+  "inclination_range_deg": [
+    52.5,
+    53.5
+  ],
+  "inclination_53_count": 3435,
+  "inclination_range_actual_deg": [
+    53.0153,
+    53.2226
+  ],
+  "mean_semimajor_height_range_km": [
+    212.26347877280352,
+    540.040279597812
+  ],
+  "inclination53_and_height545_to555_count": 0,
+  "inclination53_and_height_at_or_below550_count": 3435,
+  "inclination52p9_to53p1_count": 45,
+  "mean_height_bins_for_inclination53": {
+    "0-300": 37,
+    "300-400": 479,
+    "400-450": 427,
+    "450-500": 2458,
+    "500-525": 19,
+    "525-545": 15,
+    "545-555": 0,
+    "555-600": 0
+  },
+  "output_tle": "starlink_epoch_2026-11-30_inclination53_pm0p5deg.tle",
+  "output_sha256": "353b65087c30d9c2dbb0e544847e5084607971979ab5f656939031d8b80f38a3"
+}

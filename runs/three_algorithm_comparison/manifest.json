@@ -1,0 +1,327 @@
+{
+  "figures": {
+    "train_avg_delivery_time": {
+      "axes_count": 1,
+      "alignment": "not applicable: single panel",
+      "scale": "linear",
+      "delta_vs_DQN": false,
+      "y_limits": [
+        27.82419,
+        110.15391
+      ],
+      "algorithms": [
+        "DQN",
+        "DDQN",
+        "GAT-DDQN"
+      ],
+      "uncertainty": "omitted at user request"
+    },
+    "train_max_queue_length": {
+      "axes_count": 1,
+      "alignment": "not applicable: single panel",
+      "scale": "linear",
+      "delta_vs_DQN": false,
+      "y_limits": [
+        45.2,
+        66.8
+      ],
+      "algorithms": [
+        "DQN",
+        "DDQN",
+        "GAT-DDQN"
+      ],
+      "uncertainty": "omitted at user request"
+    },
+    "train_max_queue_length_difference_vs_dqn": {
+      "axes_count": 1,
+      "alignment": "not applicable: single panel",
+      "scale": "linear",
+      "delta_vs_DQN": true,
+      "y_limits": [
+        -13.7,
+        18.7
+      ],
+      "algorithms": [
+        "DQN",
+        "DDQN",
+        "GAT-DDQN"
+      ],
+      "uncertainty": "omitted at user request"
+    },
+    "train_avg_queue_length": {
+      "axes_count": 1,
+      "alignment": "not applicable: single panel",
+      "scale": "linear",
+      "delta_vs_DQN": false,
+      "y_limits": [
+        3.9651300000000003,
+        8.246369999999999
+      ],
+      "algorithms": [
+        "DQN",
+        "DDQN",
+        "GAT-DDQN"
+      ],
+      "uncertainty": "omitted at user request"
+    },
+    "train_node_congestion": {
+      "axes_count": 1,
+      "alignment": "not applicable: single panel",
+      "scale": "linear",
+      "delta_vs_DQN": false,
+      "y_limits": [
+        0.018369999999999997,
+        0.041530000000000004
+      ],
+      "algorithms": [
+        "DQN",
+        "DDQN",
+        "GAT-DDQN"
+      ],
+      "uncertainty": "omitted at user request"
+    },
+    "train_node_congestion_difference_vs_dqn": {
+      "axes_count": 1,
+      "alignment": "not applicable: single panel",
+      "scale": "linear",
+      "delta_vs_DQN": true,
+      "y_limits": [
+        -0.009380000000000001,
+        0.007180000000000003
+      ],
+      "algorithms": [
+        "DQN",
+        "DDQN",
+        "GAT-DDQN"
+      ],
+      "uncertainty": "omitted at user request"
+    },
+    "train_rejection_rate": {
+      "axes_count": 1,
+      "alignment": "not applicable: single panel",
+      "scale": "linear",
+      "delta_vs_DQN": false,
+      "y_limits": [
+        0.4089333,
+        0.7337337
+      ],
+      "algorithms": [
+        "DQN",
+        "DDQN",
+        "GAT-DDQN"
+      ],
+      "uncertainty": "omitted at user request"
+    },
+    "train_total_reward": {
+      "axes_count": 1,
+      "alignment": "not applicable: single panel",
+      "scale": "linear",
+      "delta_vs_DQN": false,
+      "y_limits": [
+        -6280874.1,
+        3668663.1
+      ],
+      "algorithms": [
+        "DQN",
+        "DDQN",
+        "GAT-DDQN"
+      ],
+      "uncertainty": "omitted at user request"
+    },
+    "train_avg_reward": {
+      "axes_count": 1,
+      "alignment": "not applicable: single panel",
+      "scale": "linear",
+      "delta_vs_DQN": false,
+      "y_limits": [
+        -143.0342613427556,
+        185.4283863858839
+      ],
+      "algorithms": [
+        "DQN",
+        "DDQN",
+        "GAT-DDQN"
+      ],
+      "uncertainty": "omitted at user request"
+    },
+    "train_delivery_rate": {
+      "axes_count": 1,
+      "alignment": "not applicable: single panel",
+      "scale": "linear",
+      "delta_vs_DQN": false,
+      "y_limits": [
+        0.3476666666666666,
+        0.9556666666666667
+      ],
+      "algorithms": [
+        "DQN",
+        "DDQN",
+        "GAT-DDQN"
+      ],
+      "uncertainty": "omitted at user request"
+    },
+    "train_output_change": {
+      "axes_count": 1,
+      "alignment": "not applicable: single panel",
+      "scale": "linear",
+      "delta_vs_DQN": false,
+      "y_limits": [
+        -168.2412849,
+        1851.2489859
+      ],
+      "algorithms": [
+        "DQN",
+        "DDQN",
+        "GAT-DDQN"
+      ],
+      "uncertainty": "omitted at user request"
+    },
+    "test_avg_delivery_time": {
+      "axes_count": 1,
+      "alignment": "not applicable: single panel",
+      "scale": "linear",
+      "delta_vs_DQN": false,
+      "y_limits": [
+        34.650893650538684,
+        36.51185536971618
+      ],
+      "algorithms": [
+        "DQN",
+        "DDQN",
+        "GAT-DDQN"
+      ],
+      "uncertainty": "omitted at user request"
+    },
+    "test_max_queue_length": {
+      "axes_count": 1,
+      "alignment": "not applicable: single panel",
+      "scale": "linear",
+      "delta_vs_DQN": false,
+      "y_limits": [
+        11.233333333333334,
+        56.43333333333333
+      ],
+      "algorithms": [
+        "DQN",
+        "DDQN",
+        "GAT-DDQN"
+      ],
+      "uncertainty": "omitted at user request"
+    },
+    "test_max_queue_length_difference_vs_dqn": {
+      "axes_count": 1,
+      "alignment": "not applicable: single panel",
+      "scale": "linear",
+      "delta_vs_DQN": true,
+      "y_limits": [
+        -2.4333333333333327,
+        2.7666666666666613
+      ],
+      "algorithms": [
+        "DQN",
+        "DDQN",
+        "GAT-DDQN"
+      ],
+      "uncertainty": "omitted at user request"
+    },
+    "test_avg_queue_length": {
+      "axes_count": 1,
+      "alignment": "not applicable: single panel",
+      "scale": "linear",
+      "delta_vs_DQN": false,
+      "y_limits": [
+        1.4832807143279276,
+        5.247878714369064
+      ],
+      "algorithms": [
+        "DQN",
+        "DDQN",
+        "GAT-DDQN"
+      ],
+      "uncertainty": "omitted at user request"
+    },
+    "test_decision_time": {
+      "axes_count": 1,
+      "alignment": "not applicable: single panel",
+      "scale": "linear",
+      "delta_vs_DQN": false,
+      "y_limits": [
+        0.3226102296030965,
+        1.3310136117668656
+      ],
+      "algorithms": [
+        "DQN",
+        "DDQN",
+        "GAT-DDQN"
+      ],
+      "uncertainty": "omitted at user request"
+    }
+  },
+  "inputs": {
+    "DQN_20261130_002434.csv": {
+      "sha256": "706d041631de8e88528bfc2daef8772c3946f5a082451e9d88d76b9191bd5b7d"
+    },
+    "DDQN_20261130_021438.csv": {
+      "sha256": "c3f1562ddbf90e759038057aec757ecfbbdb74df2b8bd69bd5e4b43e77c5b5ee"
+    },
+    "GAT+DDQN_20261130_042549.csv": {
+      "sha256": "79f7a88c2f7ad15aac971d68b432090bc294eae5d13bc2e2ff0c0cb2421bd578"
+    },
+    "plots\\comparison\\dqn_test_avg_deliv_20261130_002434.npy": {
+      "sha256": "96a3018aa0e4a9a5b77d2f52da0d239a7c2a147467a27d56488ed16bb814ed92"
+    },
+    "plots\\comparison\\ddqn_test_avg_deliv_20261130_002434.npy": {
+      "sha256": "1a3953d17aa9fdf76690049f236d6bf40f6787ae359f6f71927a4f670c3e8035"
+    },
+    "plots\\comparison\\gat_ddqn_test_avg_deliv_20261130_002434.npy": {
+      "sha256": "dd0f6b5e71a294d9f63e6209fe1d021bb15e222b64e3280f2f93d0628a609363"
+    },
+    "plots\\comparison\\dqn_test_maxNumPkts_20261130_002434.npy": {
+      "sha256": "da9a4431fe2abc6ede5d2348537a618ddb98181b73c263e920f5636de4f07f88"
+    },
+    "plots\\comparison\\ddqn_test_maxNumPkts_20261130_002434.npy": {
+      "sha256": "f52dda6bc2df6084af0d06caa06b3b4ec37a281e8e067442155783a946f457b5"
+    },
+    "plots\\comparison\\gat_ddqn_test_maxNumPkts_20261130_002434.npy": {
+      "sha256": "ce2d0032d6e69939289c806f3c5d7f8feddade387d8dfee675c2df5914f95227"
+    },
+    "plots\\comparison\\dqn_test_avg_q_len_20261130_002434.npy": {
+      "sha256": "a447a3ae2dadcad44b5f761d7b749b314165aba84d1333677edd8b523f6017fb"
+    },
+    "plots\\comparison\\ddqn_test_avg_q_len_20261130_002434.npy": {
+      "sha256": "fa55c53e4c23f2d9bc7f30143c0d1cdd736dae3caff2f7528f101db3a756bb30"
+    },
+    "plots\\comparison\\gat_ddqn_test_avg_q_len_20261130_002434.npy": {
+      "sha256": "d12393d1e896b486ea3634b9b94491e75bdc89baafd431f32e2cf5ace84a612f"
+    },
+    "plots\\comparison\\dqn_test_decision_time_20261130_002434.npy": {
+      "sha256": "08b34021ec6a26a44565d3ee5edd424638788f8f9a2b255a9c7224df34f015f9"
+    },
+    "plots\\comparison\\ddqn_test_decision_time_20261130_002434.npy": {
+      "sha256": "cd28fd05da975b1ba9461202719f95b55200710e196c7d24242b9940631a93cb"
+    },
+    "plots\\comparison\\gat_ddqn_test_decision_time_20261130_002434.npy": {
+      "sha256": "e0fe42008b35497aab80ce089dca4a001caee614e9e0a83472def5d9db1a2b96"
+    }
+  },
+  "missing_test_metrics": [
+    "avg_perc_at_capacity",
+    "rejection_rate"
+  ],
+  "loads": [
+    500,
+    1000,
+    1500,
+    2000,
+    2500
+  ],
+  "trials_per_load": 3,
+  "training_smooth_window": 1,
+  "exclusions": "PPO excluded at user request; all rows retained in the three selected CSVs.",
+  "contract": "Descriptive comparison of saved runs; no significance or superiority claim.",
+  "training_files": {
+    "DQN": "DQN_20261130_002434.csv",
+    "DDQN": "DDQN_20261130_021438.csv",
+    "GAT-DDQN": "GAT+DDQN_20261130_042549.csv"
+  }
+}

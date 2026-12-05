@@ -1,0 +1,17 @@
+{
+  "two_no_self": {
+    "star_neighbor_queue_delta": 0.0,
+    "compact_dense_output_and_gradient_equivalence": true,
+    "parameters": 619
+  },
+  "two_self_residual": {
+    "star_neighbor_queue_delta": 0.044971949894035024,
+    "compact_dense_output_and_gradient_equivalence": true,
+    "parameters": 619
+  },
+  "one_no_self": {
+    "star_neighbor_queue_delta": 0.08816839182324693,
+    "compact_dense_output_and_gradient_equivalence": true,
+    "parameters": 330
+  }
+}

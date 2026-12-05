@@ -1,0 +1,2 @@
+Episode,Avg_Delivery_Time,Avg_Inference_Time,Avg_Reward,Max_Queue_Length,Avg_Queue_Length,Node_Congestion_Rate,Empty_Node_Percentage,Rejection_Rate,Epsilon,Reward_Diff,Episode_Time,Time_Steps,Total_Reward,Reward_Count
+1,21.6667,0.0,66.988,3,1.0698,0.0,90.9091,0.0,0.139304,0.0,1.87,40,22374.0,334

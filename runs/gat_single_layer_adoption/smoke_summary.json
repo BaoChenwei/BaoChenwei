@@ -1,0 +1,1 @@
+{"algorithm": "GAT-DDQN", "training_episodes": 2, "test_loads": [8, 16], "single_layer": true}

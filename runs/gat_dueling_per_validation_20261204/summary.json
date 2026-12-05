@@ -1,0 +1,41 @@
+{
+  "algorithm": "GAT-Dueling-DDQN",
+  "nodes": 66,
+  "device": "CPU",
+  "seed": 42,
+  "training_episodes": 2,
+  "steps_per_episode": 5,
+  "training_initial_packets": 150,
+  "test_initial_loads": [
+    100,
+    150
+  ],
+  "replay": "TD-error prioritized sampling, no importance-sampling correction",
+  "batch_size": 4,
+  "memory_capacity": 16,
+  "trace": [
+    {
+      "loads": [
+        150,
+        150,
+        150,
+        100,
+        150
+      ],
+      "train_steps": 10,
+      "test_steps": 10,
+      "sync_steps": [
+        5,
+        10
+      ],
+      "replay_modes": [
+        false,
+        false,
+        true
+      ]
+    }
+  ],
+  "status": "passed",
+  "root_settings_sha256": "660c987592eb11dbfc99c907432f88d852e30ce7a61c976e400c9ce3e392797f",
+  "scope": "execution smoke test; not a performance comparison"
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "seed": 11,
+    "strict_loaded_networks": 132,
+    "max_absolute_output_difference": 0.0
+  },
+  {
+    "seed": 29,
+    "strict_loaded_networks": 132,
+    "max_absolute_output_difference": 0.0
+  },
+  {
+    "seed": 47,
+    "strict_loaded_networks": 132,
+    "max_absolute_output_difference": 0.0
+  }
+]

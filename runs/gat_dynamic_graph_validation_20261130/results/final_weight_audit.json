@@ -1,0 +1,116 @@
+[
+  {
+    "variant_seed": "ddqn_seed11",
+    "finite_weights": true,
+    "direct_branch_output_norms": []
+  },
+  {
+    "variant_seed": "ddqn_seed29",
+    "finite_weights": true,
+    "direct_branch_output_norms": []
+  },
+  {
+    "variant_seed": "ddqn_seed47",
+    "finite_weights": true,
+    "direct_branch_output_norms": []
+  },
+  {
+    "variant_seed": "dqn_seed11",
+    "finite_weights": true,
+    "direct_branch_output_norms": []
+  },
+  {
+    "variant_seed": "dqn_seed29",
+    "finite_weights": true,
+    "direct_branch_output_norms": []
+  },
+  {
+    "variant_seed": "dqn_seed47",
+    "finite_weights": true,
+    "direct_branch_output_norms": []
+  },
+  {
+    "variant_seed": "gat_dynamic_direct_seed11",
+    "finite_weights": true,
+    "direct_branch_output_norms": [
+      57.378692626953125,
+      53.77971267700195,
+      46.595420837402344,
+      53.68730545043945,
+      52.230709075927734,
+      57.374969482421875,
+      49.605072021484375,
+      49.26707077026367,
+      59.74643325805664,
+      47.282894134521484,
+      50.7624626159668,
+      52.852298736572266
+    ]
+  },
+  {
+    "variant_seed": "gat_dynamic_direct_seed29",
+    "finite_weights": true,
+    "direct_branch_output_norms": [
+      60.88219451904297,
+      35.34528350830078,
+      49.37903594970703,
+      54.76015853881836,
+      47.65559005737305,
+      54.190643310546875,
+      50.45991516113281,
+      55.1049919128418,
+      56.47285461425781,
+      51.67912673950195,
+      55.2525749206543,
+      61.32387161254883
+    ]
+  },
+  {
+    "variant_seed": "gat_dynamic_direct_seed47",
+    "finite_weights": true,
+    "direct_branch_output_norms": [
+      50.2341194152832,
+      50.11195373535156,
+      47.983863830566406,
+      56.81727600097656,
+      45.675148010253906,
+      47.784271240234375,
+      54.984439849853516,
+      63.92122268676758,
+      51.642852783203125,
+      48.61773681640625,
+      51.104522705078125,
+      54.49846649169922
+    ]
+  },
+  {
+    "variant_seed": "gat_dynamic_seed11",
+    "finite_weights": true,
+    "direct_branch_output_norms": []
+  },
+  {
+    "variant_seed": "gat_dynamic_seed29",
+    "finite_weights": true,
+    "direct_branch_output_norms": []
+  },
+  {
+    "variant_seed": "gat_dynamic_seed47",
+    "finite_weights": true,
+    "direct_branch_output_norms": []
+  },
+  {
+    "variant_seed": "gat_legacy_seed11",
+    "finite_weights": true,
+    "direct_branch_output_norms": []
+  },
+  {
+    "variant_seed": "gat_legacy_seed29",
+    "finite_weights": true,
+    "direct_branch_output_norms": []
+  },
+  {
+    "variant_seed": "gat_legacy_seed47",
+    "finite_weights": true,
+    "direct_branch_output_norms": []
+  }
+]

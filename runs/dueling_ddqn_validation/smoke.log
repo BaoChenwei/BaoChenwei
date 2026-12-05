@@ -1,0 +1,123 @@
+
+================================================================================
+设备信息 (Device Information)
+================================================================================
+PyTorch版本: 2.6.0+cu124
+PyTorch编译的CUDA版本: 12.4
+✓ nvidia-smi可用（NVIDIA驱动已安装）
+  系统CUDA版本: | NVIDIA-SMI 572.83                 Driver Version: 572.83         CUDA Version: 12.8     |
+
+✓ CUDA可用: 是
+可用GPU数量: 1
+  GPU 0: NVIDIA GeForce RTX 4060 Laptop GPU
+    内存: 8.00 GB
+    计算能力: 8.9
+
+当前使用GPU: 0
+GPU名称: NVIDIA GeForce RTX 4060 Laptop GPU
+已分配内存: 0.00 GB
+已保留内存: 0.00 GB
+
+环境变量 CUDA_VISIBLE_DEVICES: 未设置
+================================================================================
+
+  已设置中文字体: SimSun
+  已设置英文字体: Times New Roman
+
+================================================================================
+开始运行算法: Dueling-DDQN
+================================================================================
+
+训练结果将保存到: Dueling-DDQN_20261202_231637.csv
+Environment reset
+  初始化奖励计算成功
+
+开始训练 Dueling-DDQN...
+  配置信息:
+    - 训练轮数: 2
+    - 每轮最大时间步: 8
+    - 网络节点数: 8
+    - 批次大小: 2
+    - 使用GAT: 0
+    - 计算设备: CUDA
+    - GPU名称: NVIDIA GeForce RTX 4060 Laptop GPU
+---------- Dueling-DDQN Episode: 1/2 ----------
+  Episode 1 开始时间: 23:16:38
+  Time step    1/8 | 已用时间: 0.0s | 交付:     0 | Epsilon: 0.7000
+  开始执行第一个时间步的 updateWhole...
+  Time step    5/8 | 已用时间: 0.2s | 交付:     2 | Epsilon: 0.7000
+  Episode 1 完成时间: 23:16:38 | 耗时: 0.19 秒 (0.00 分钟)
+  回合累计奖励: 1633.00 | 平均转发奖励: 60.4815
+avg deliv time: 6.5
+Episode 1 | 交付: 2/20 | 平均交付时间: 6.50 步 | Epsilon: 0.700000
+Environment reset
+---------- Dueling-DDQN Episode: 2/2 ----------
+  Episode 2 开始时间: 23:16:38
+  Time step    1/8 | 已用时间: 0.0s | 交付:     0 | Epsilon: 0.6790
+  开始执行第一个时间步的 updateWhole...
+  Time step    5/8 | 已用时间: 0.1s | 交付:     4 | Epsilon: 0.6790
+  Episode 2 完成时间: 23:16:38 | 耗时: 0.11 秒 (0.00 分钟)
+  回合累计奖励: 2287.00 | 平均转发奖励: 67.2647
+avg deliv time: 13.2
+Episode 2 | 交付: 5/20 | 平均交付时间: 13.20 步 | Epsilon: 0.679000
+Environment reset
+
+Dueling-DDQN 训练完成！
+
+开始测试 Dueling-DDQN...
+负载测试记录将保存到: D:\Intelligent-Inter-Satellite-Routing-main\DDQN-Project-Doctor\runs\dueling_ddqn_validation\workspace\Dueling-DDQN_test_20261202_231637.csv
+  测试负载: 8
+Environment reset
+  测试负载: 16
+Environment reset
+Dueling-DDQN 测试完成！
+
+
+================================================================================
+开始运行算法: DDQN
+================================================================================
+
+训练结果将保存到: DDQN_20261202_231638.csv
+Environment reset
+  初始化奖励计算成功
+
+开始训练 DDQN...
+  配置信息:
+    - 训练轮数: 2
+    - 每轮最大时间步: 8
+    - 网络节点数: 8
+    - 批次大小: 2
+    - 使用GAT: 0
+    - 计算设备: CUDA
+    - GPU名称: NVIDIA GeForce RTX 4060 Laptop GPU
+---------- DDQN Episode: 1/2 ----------
+  Episode 1 开始时间: 23:16:38
+  Time step    1/8 | 已用时间: 0.0s | 交付:     0 | Epsilon: 0.7000
+  开始执行第一个时间步的 updateWhole...
+  Time step    5/8 | 已用时间: 0.0s | 交付:     2 | Epsilon: 0.7000
+  Episode 1 完成时间: 23:16:38 | 耗时: 0.06 秒 (0.00 分钟)
+  回合累计奖励: 1700.00 | 平均转发奖励: 56.6667
+avg deliv time: 6.5
+Episode 1 | 交付: 2/20 | 平均交付时间: 6.50 步 | Epsilon: 0.700000
+Environment reset
+---------- DDQN Episode: 2/2 ----------
+  Episode 2 开始时间: 23:16:38
+  Time step    1/8 | 已用时间: 0.0s | 交付:     0 | Epsilon: 0.6790
+  开始执行第一个时间步的 updateWhole...
+  Time step    5/8 | 已用时间: 0.0s | 交付:     2 | Epsilon: 0.6790
+  Episode 2 完成时间: 23:16:38 | 耗时: 0.09 秒 (0.00 分钟)
+  回合累计奖励: 1672.00 | 平均转发奖励: 61.9259
+avg deliv time: 7.0
+Episode 2 | 交付: 2/20 | 平均交付时间: 7.00 步 | Epsilon: 0.679000
+Environment reset
+
+DDQN 训练完成！
+
+开始测试 DDQN...
+负载测试记录将保存到: D:\Intelligent-Inter-Satellite-Routing-main\DDQN-Project-Doctor\runs\dueling_ddqn_validation\workspace\DDQN_test_20261202_231638.csv
+  测试负载: 8
+Environment reset
+  测试负载: 16
+Environment reset
+DDQN 测试完成！
+

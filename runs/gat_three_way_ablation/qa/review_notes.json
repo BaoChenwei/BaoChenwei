@@ -1,0 +1,7 @@
+{
+  "figure_review": "All eight figures inspected; labels, legend, source units and means consistent.",
+  "source_warnings_review": "300 dpi PNG plus vector PDF/SVG are intended screening exports. No TIFF requested. Uncertainty bands omitted at user request; seed SD and paired differences provided as CSV.",
+  "structure_validation": "Baseline matches production eval outputs; compact/dense eval output and gradient equivalence verified.",
+  "data_validation": "135 training rows, 162 test rows, all nine jobs complete; matched initial traffic scenario hashes; no missing primary metric; all 594 probed policy state dictionaries and outputs finite.",
+  "limitations": "15-episode exploratory screening; old packet timing retained; self-loop and residual are joint intervention; fixed star probes do not represent all deployment states."
+}

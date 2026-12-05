@@ -1,0 +1,4 @@
+{
+  "algorithm": "DDQN",
+  "actual_network_and_ddqn_flags_match": true
+}

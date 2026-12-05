@@ -1,0 +1,20 @@
+{
+  "passed": 15,
+  "checks": [
+    "replay freezes queues, topology and delay",
+    "ring buffer evicts oldest and recent sampling is chronological",
+    "legacy four-field push and random sampling",
+    "priority replay supports batch size one",
+    "empty memory readiness",
+    "neighbor queues change Q without changing current-node observation",
+    "delay attention coefficients receive finite nonzero gradients",
+    "nonuniform delay changes attention/Q",
+    "direct branch retains local queue information even with no graph edges",
+    "batch samples keep independent graph features",
+    "DDQN uses historical next-action mask and policy selection/target evaluation",
+    "DQN target max uses historical mask",
+    "terminal bootstrap is zero",
+    "isolated next-node bootstrap is finite zero",
+    "decision snapshots include temporarily deferred packets and independent neighbor queues/delays"
+  ]
+}

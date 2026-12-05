@@ -1,0 +1,140 @@
+{
+  "episodes": 15,
+  "steps": 40,
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "variants": [
+    "DQN",
+    "DDQN",
+    "GAT-DDQN"
+  ],
+  "device": "cpu",
+  "worker_processes": 3,
+  "torch_threads_per_process": 1,
+  "nodes": 12,
+  "training_load": 96,
+  "test_loads": [
+    24,
+    60,
+    96
+  ],
+  "test_trials": 3,
+  "early_stopping": false,
+  "reinjection": false,
+  "target_update_steps": 10,
+  "original_setting_sha256": "f8a8394aad13ca03938b785502c4f3b92628593e2a4f3d3e285fa2012fb59b99",
+  "scenarios_sha256": {
+    "test_load24_trial1.npz": "0121798b731729178cf3d296e998d902d75f49b66bc88a1a921a2fb5427e6a33",
+    "test_load24_trial2.npz": "f5b48b64ed0a1058d0d984854177d2b66790fb9ab670d189ef50643fc587f50d",
+    "test_load24_trial3.npz": "826babc91360921f6839c23f65afe26810c662c6774c8e664759130e69eea808",
+    "test_load60_trial1.npz": "8b8a2b51bc33d974c832a1e1d1eca7937cde5075433bf76d3c22f5e9f7bbc1db",
+    "test_load60_trial2.npz": "a3f5b345af0490e004fbe8c69ddc0890dddafed48177d516a40796a32697762e",
+    "test_load60_trial3.npz": "8abe4bf44c7570b2fed08d9396692e8d4695451cde52568fcff87c0eb69df10b",
+    "test_load96_trial1.npz": "c7713dfc1abbf3aae0f3ff262bc353591de1b65e37eb94b5c9033de8dccba47c",
+    "test_load96_trial2.npz": "ee48a439a1b65240cca89c73885b73767c7d5cf53173f8442ca8cfba15af018e",
+    "test_load96_trial3.npz": "6253326e47bd9e6c1b6825141e392c9fb60b5f814787a20187f11490fa3e7bb8",
+    "train_seed11_episode1.npz": "291633e6f82da986f3668efec77c58743e09fcad7bf95641a2c51ed6e6e10519",
+    "train_seed11_episode10.npz": "6997f8f34311f06342c18bbe8a532c0c43cc3fac338543c41def96edeae6f2cd",
+    "train_seed11_episode11.npz": "c03852d5589244d211af6aa571cbdbff225968a94ae99d3a769073e9d6f4bb8b",
+    "train_seed11_episode12.npz": "0d3caef1a18e24693731b78115eab25f75e429833318ee8096d73d877bcd7549",
+    "train_seed11_episode13.npz": "8a33956b28c7868b0a8eacebc9d89feb17c8aa0b88b79ee0dedd9da5db967e1a",
+    "train_seed11_episode14.npz": "71306af0d50b7b37615eca970667960789bf8c7337bd65bfa891ea38591625e7",
+    "train_seed11_episode15.npz": "d28fd3b89982ee24ab24b7aeb7bbbf21342bf2bf8176916f3f9857ddde284c70",
+    "train_seed11_episode2.npz": "217f043d64f5bbb29afeb73052a72bc168318335a54cac48927a58d906b343c4",
+    "train_seed11_episode3.npz": "6bf1a334ce671245c6bb838e1e8488f86690b40f2c52a3a02d1d79b8fe11ee3a",
+    "train_seed11_episode4.npz": "2abaebc0baf43f9e2ca16e05fd9094a858316a8812c66ac1a6936e9da4ca1644",
+    "train_seed11_episode5.npz": "1a5ba528fae6000ad52df1e81efde1d6648767c4bb93296d4b95f8a4c5f87cfb",
+    "train_seed11_episode6.npz": "af54249c23beee54c77d4b880735b765aa2e8efa9ec075f252847117c9998cb8",
+    "train_seed11_episode7.npz": "60467a1431578e67cc007876aa17adf9c00152f8ba63b7f43a2463d3d739c8fe",
+    "train_seed11_episode8.npz": "a73b58643bff8dbe643eb1ac65be94a73a2d15752834acd19479a322ac20c826",
+    "train_seed11_episode9.npz": "d20f992c7b22c3eacb83080cf0fc73759ca1c6a48ea60cc7cef1694727478b79",
+    "train_seed29_episode1.npz": "eae0835f4a44054585e50415b0ade7344a3c53ce75d38a44bc4c99977636fa8e",
+    "train_seed29_episode10.npz": "c89eaceafb726d3d3350cfc349e188b61ed7ab665794b8db38fdfad9cd886c20",
+    "train_seed29_episode11.npz": "6fae35a7adbc21f906161c9e46e689ac31c85c77095fdec7a7c133dc5bb44000",
+    "train_seed29_episode12.npz": "8d8534485eae247abb53649af367ea1333f7d7c32c05111a34bf4f4ffbacdf4d",
+    "train_seed29_episode13.npz": "af96e2fe8f75a2c3570706a791f5d81fce89b63c149a6fb1b5b5c102fa506e8a",
+    "train_seed29_episode14.npz": "908e4956934c639cadccdf6458a11d2c2bfd5c7fa180a19fc4cf57ed0fcf9d37",
+    "train_seed29_episode15.npz": "bb6eb2c438e3bb519c02d3549500a82586030eaad17afe309ab00a45647c4103",
+    "train_seed29_episode2.npz": "12eeabb8d5f6544393ac60e1e5e92771bcdf2e2b16e3b8011e26eebcf9ca3aae",
+    "train_seed29_episode3.npz": "c9d46b8ef52e496c6b26c762547be1c8bbec525a013ca5d0c33cc7d4e43c3f70",
+    "train_seed29_episode4.npz": "320c4a3c8c91c7b8076659bd7651bd3220f945f4143c588aa6891a59c0f2f264",
+    "train_seed29_episode5.npz": "2d8b56ae9831880f6c33d0c5fbde4d53090b457a69e550cbc7d95310dd15f348",
+    "train_seed29_episode6.npz": "fd2c361ed35bb45cec2204e35b6f9421a274748948c797e5db3dbe99b18f7aea",
+    "train_seed29_episode7.npz": "744eb1e5181b485457519b6aab8083c55c0a93ae90011756a693bfd7c415dc7f",
+    "train_seed29_episode8.npz": "113201df1aec1c25756b7518cb3c820756378a35e6c9f898d7f68deaa5c3a04d",
+    "train_seed29_episode9.npz": "5bd001427f8954c5421f3de60387e7df9161305655621461e15439a82a158141",
+    "train_seed47_episode1.npz": "1450b2b2572c4b991df308e2ee7f66c393afb5572fe4b19c426423e42a1aece1",
+    "train_seed47_episode10.npz": "d0d01a3804c8075d0509a2475369597e4cd3e3b01c82ad8314e4ac451b498765",
+    "train_seed47_episode11.npz": "3b88d096d2177826235cedc14235be3609f91ffa610ec1a5a632768f25796bff",
+    "train_seed47_episode12.npz": "2434a314e29936f9fcc3216d4a3a91d8298e6f9e9d824260362e131976ec74cd",
+    "train_seed47_episode13.npz": "2d5b7fc9b47c03190dc1abd7f14fe2cd850fd7139631b26664af5f1f8506a08b",
+    "train_seed47_episode14.npz": "4c5958adbe06a68f2b2449b6b4526503184711cbd27c8808239ac18dc705f20f",
+    "train_seed47_episode15.npz": "9dfc704d78e292150b67ba6260466efc8812cf8ddc5a97c2539974f2e65501a0",
+    "train_seed47_episode2.npz": "b75eb38568e7240f8e6433bbfd75a1ac94a277c5ad9299cfd0fbf6bb4858dc60",
+    "train_seed47_episode3.npz": "ff9c9e85cafb8c9caaa09458374c840f5416320f327d604bf61018fbae6213c2",
+    "train_seed47_episode4.npz": "9228edf0714f6ba6adc7a1eb7c278d8aa118f295ad6aefec6b2eacf31d718b97",
+    "train_seed47_episode5.npz": "12e2e9be5eb55569533e8a708a0df8228c5e24090336c01ffd4083e6ba47f5d2",
+    "train_seed47_episode6.npz": "f1ad3de9d846985ca52c14109db720a5c496cdd09705da2bb61cadd667b3f6f4",
+    "train_seed47_episode7.npz": "40def140f49365758b583970f5adbbfb09e8adbb2eecd50822284a3b1a8062be",
+    "train_seed47_episode8.npz": "6d625e09c67dc01183cc1acfbd5e0d03036eb4e74f8604b938c471e6dd47ada3",
+    "train_seed47_episode9.npz": "66ff292f24fa84db75a6acc96f22c63489cd8ac7a6fb44a3d83e1b6d49ac7575"
+  },
+  "selected_architecture": {
+    "observation_hops": 1,
+    "attention_self_loops": false,
+    "direct_state_branch": false,
+    "queue_features": true,
+    "edge_delay_features": true,
+    "historical_graph_replay": true
+  },
+  "provenance": [
+    {
+      "Algorithm": "DQN",
+      "Seed": 11,
+      "policy_weights_sha256": "c1f48c4d5b91c2cbee3e226bba7b898910b6d83b214c4fa0947025c98be54afd"
+    },
+    {
+      "Algorithm": "DQN",
+      "Seed": 29,
+      "policy_weights_sha256": "92f88a9d9defe7c7e06dc00e18adda5586b4e8dd7b4f4a9d3bf4899763a19a71"
+    },
+    {
+      "Algorithm": "DQN",
+      "Seed": 47,
+      "policy_weights_sha256": "5a0cd7a36f5e526a8ab17f2ea2e96b47efe829f25a703b98011dd2667306276a"
+    },
+    {
+      "Algorithm": "DDQN",
+      "Seed": 11,
+      "policy_weights_sha256": "6eb3d35886ef11b4eb39255cda8a4c04355824eac2a24c25abbcad0a8b98341a"
+    },
+    {
+      "Algorithm": "DDQN",
+      "Seed": 29,
+      "policy_weights_sha256": "8c330ab9ecae7b40f2bad121a05a315ff6314054cc1a72ea7a00b5a3368cf18b"
+    },
+    {
+      "Algorithm": "DDQN",
+      "Seed": 47,
+      "policy_weights_sha256": "886778ac4789c250eb0d6d9ce8b50a111216fd16456b8f89b3277d24484c1354"
+    },
+    {
+      "Algorithm": "GAT-DDQN",
+      "Seed": 11,
+      "policy_weights_sha256": "9204ac11d71cd9a05714552ef01d4e85836743a5b942c3023a15da787313d568"
+    },
+    {
+      "Algorithm": "GAT-DDQN",
+      "Seed": 29,
+      "policy_weights_sha256": "3394d1587068602743ba14b165f7e869b2a106f912cd2a196b7b6f48a0647cb1"
+    },
+    {
+      "Algorithm": "GAT-DDQN",
+      "Seed": 47,
+      "policy_weights_sha256": "2ed561759ca6889efc5c7aae9fe1cb24cdbb6f0b182fe969b1f50e4b4ff171d8"
+    }
+  ]
+}

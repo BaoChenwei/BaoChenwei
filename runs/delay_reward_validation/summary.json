@@ -1,0 +1,8 @@
+{
+  "tests_run": 9,
+  "passed": true,
+  "coefficient": 5.0,
+  "penalty_scope": "GAT variants only, ordinary reachable forwarding; non-GAT, arrival and unreachable branches exempt",
+  "time_definition": "existing packet._time increment since last reward-bearing forwarding",
+  "rejection": "None preserved; pending time charged only if next valid forwarding is ordinary reachable"
+}

@@ -1,0 +1,74 @@
+
+================================================================================
+设备信息 (Device Information)
+================================================================================
+PyTorch版本: 2.6.0+cu124
+PyTorch编译的CUDA版本: 12.4
+✓ nvidia-smi可用（NVIDIA驱动已安装）
+  系统CUDA版本: | NVIDIA-SMI 572.83                 Driver Version: 572.83         CUDA Version: 12.8     |
+
+✗ CUDA可用: 否
+使用设备: CPU
+CPU线程数: 1
+
+诊断信息:
+  PyTorch无法检测到CUDA
+  PyTorch版本: 2.6.0+cu124, CUDA版本: 12.4
+    系统CUDA版本: | NVIDIA-SMI 572.83                 Driver Version: 572.83         CUDA Version: 12.8     |
+
+环境变量 CUDA_VISIBLE_DEVICES: 
+  ⚠️  警告: CUDA_VISIBLE_DEVICES设置为空，GPU已被禁用
+================================================================================
+
+  已设置中文字体: SimSun
+  已设置英文字体: Times New Roman
+================================================================================
+算法对比系统
+将依次运行: DQN、DDQN、GAT+DDQN
+================================================================================
+开始时间: 2026-11-30 19:05:59
+
+================================================================================
+开始运行算法: DQN
+================================================================================
+
+训练结果将保存到: DQN_20261130_190600.csv
+Environment reset
+  初始化奖励计算成功
+
+开始训练 DQN...
+  配置信息:
+    - 训练轮数: 1
+    - 每轮最大时间步: 4
+    - 网络节点数: 66
+    - 批次大小: 16
+    - 使用GAT: 0
+    - 计算设备: CPU
+---------- DQN Episode: 1/1 ----------
+  Episode 1 开始时间: 19:06:01
+  Time step    1/4 | 已用时间: 0.0s | 交付:     0 | Epsilon: 0.7000
+  开始执行第一个时间步的 updateWhole...
+  Episode 1 完成时间: 19:06:01 | 耗时: 0.02 秒 (0.00 分钟)
+  回合累计奖励: 3775.00 | 平均转发奖励: 58.0769
+
+已恢复原始配置文件 Setting.json
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import torch,runpy; torch.cuda.is_available=lambda:False; torch.set_num_threads(1); runpy.run_path('compare_algorithms.py',run_name='__main__')
+                                                                                        ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "compare_algorithms.py", line 1185, in <module>
+    main()
+    ~~~~^^
+  File "compare_algorithms.py", line 1100, in main
+    result = run_algorithm(alg)
+  File "compare_algorithms.py", line 447, in run_algorithm
+    avg_deliv = env.calc_avg_delivery()
+  File "D:\Intelligent-Inter-Satellite-Routing-main\DDQN-Project-Doctor\runs\gat_dynamic_graph_validation_20261130\results\smoke_66\our_env.py", line 458, in calc_avg_delivery
+    avg = sum(self.dynetwork._delivery_times) / \
+          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~
+        len(self.dynetwork._delivery_times)
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ZeroDivisionError: division by zero

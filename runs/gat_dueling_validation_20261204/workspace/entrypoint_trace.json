@@ -1,0 +1,1 @@
+[{"loads": [150, 150, 150, 100, 150], "train_steps": 10, "test_steps": 10, "sync_steps": [5, 10]}]

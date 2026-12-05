@@ -1,0 +1,11 @@
+{
+  "elapsed_seconds": 383.35585355758667,
+  "root_settings_unchanged": true,
+  "complete": true,
+  "functional_checks_passed": 37,
+  "training_records": 168,
+  "test_records": 189,
+  "tested_source_matches_project": true,
+  "reference_checkpoints_unchanged": 12,
+  "real_66_node_entry_point_passed": true
+}

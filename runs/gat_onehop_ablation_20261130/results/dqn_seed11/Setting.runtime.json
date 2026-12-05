@@ -1,0 +1,49 @@
+{
+  "NETWORK": {
+    "number nodes": 12,
+    "edge degree": 4,
+    "holding capacity": 10,
+    "sending capacity": 2,
+    "initial num packets": 96,
+    "max_additional_packets": 1,
+    "max_edge_weight": 5,
+    "min_edge_removal": 0,
+    "max_edge_removal": 2,
+    "edge_change_type": "sinusoidal",
+    "network_type": "barabasi-albert"
+  },
+  "DQN": {
+    "take_queue_size_as_input": 1,
+    "memory_batch_size": 16,
+    "memory_bank_size": 128,
+    "optimizer_learning_rate": 0.005,
+    "optimize_per_episode": 1,
+    "use_ddqn": 0,
+    "use_gat": 0,
+    "gat_use_queue": 1,
+    "gat_dynamic_graph": 0,
+    "gat_direct_state": 0,
+    "gat_observation_hops": 2,
+    "gat_self_loops": 0
+  },
+  "AGENT": {
+    "epsilon": 0.7,
+    "decay_epsilon_rate": 0.958405,
+    "gamma_for_next_q_val": 0.6,
+    "use_random_sample_memory": 1,
+    "use_most_recent_memory": 0,
+    "use_priority_memory": 0
+  },
+  "Simulation": {
+    "training_episodes": 8,
+    "max_allowed_time_step_per_episode": 40,
+    "num_time_step_to_update_target_network": 100,
+    "test_network_load_min": 500,
+    "test_network_load_max": 2500,
+    "test_network_load_step_size": 500,
+    "test_trials_per_load": 3,
+    "learning_plot": 1,
+    "test_diff_network_load_plot": 1,
+    "plot_routing_network": 0
+  }
+}

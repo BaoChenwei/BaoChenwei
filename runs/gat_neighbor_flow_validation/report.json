@@ -1,0 +1,33 @@
+{
+  "star_eval": {
+    "neighbor_queue_max_abs_delta": 5.551115123125783e-17,
+    "current_queue_max_abs_delta": 0.07920975440054123,
+    "neighbor_queue_jacobian_max": 2.8402251603642435e-17
+  },
+  "triangle_eval": {
+    "neighbor_queue_max_abs_delta": 0.00461478507588528,
+    "current_queue_max_abs_delta": 0.059776282864204,
+    "neighbor_queue_jacobian_max": 0.015337751169296405
+  },
+  "current_AER_result1": {
+    "nodes": 66,
+    "edges": 153,
+    "triangles": 37,
+    "centers_without_neighbor_neighbor_edges": 9
+  },
+  "actual_ego_probes": {
+    "centers": 66,
+    "max_neighbor_queue_delta": 0.041800428186177685,
+    "max_own_queue_delta": 0.18007911789992626
+  },
+  "conditions": {
+    "implementation": "current GAT_DQN.py",
+    "weights": "random initialization; no trained checkpoint loaded",
+    "seed": 42,
+    "mode": "eval (dropout disabled)",
+    "dtype": "float64",
+    "queue_perturbation": "+0.4 to both queue channels at one node",
+    "edge_attention_parameter": 0.8,
+    "purpose": "structural dependence test, not a performance benchmark"
+  }
+}

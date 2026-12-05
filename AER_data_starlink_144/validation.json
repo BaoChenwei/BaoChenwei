@@ -1,0 +1,32 @@
+{
+  "validated_snapshots": 1441,
+  "matrix_shape": [
+    144,
+    144
+  ],
+  "all_finite": true,
+  "all_symmetric": true,
+  "all_diagonals_zero": true,
+  "all_valid_links_greater_than_one": true,
+  "all_connected": true,
+  "existing_loader_compatible": true,
+  "all_checksums_match": true,
+  "all_consecutive_snapshots_change": true,
+  "edge_count_range": [
+    288,
+    288
+  ],
+  "degree_range": [
+    4,
+    4
+  ],
+  "positive_distance_range_m": [
+    390572.0,
+    4829190.0
+  ],
+  "total_csv_bytes": 67967460,
+  "original_first_csv_shape": [
+    66,
+    66
+  ]
+}

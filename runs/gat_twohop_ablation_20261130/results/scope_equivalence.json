@@ -1,0 +1,16 @@
+[
+  {
+    "full": "gat_global",
+    "local": "gat_twohop",
+    "max_absolute_test_metric_difference": 0.0,
+    "max_absolute_train_metric_difference": 0.0,
+    "max_absolute_checkpoint_weight_difference": 0.0
+  },
+  {
+    "full": "gat_global_direct",
+    "local": "gat_twohop_direct",
+    "max_absolute_test_metric_difference": 0.0,
+    "max_absolute_train_metric_difference": 0.0,
+    "max_absolute_checkpoint_weight_difference": 0.0
+  }
+]

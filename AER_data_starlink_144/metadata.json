@@ -1,0 +1,51 @@
+{
+  "dataset": "Synthetic Starlink-like 12x12 satellite ISL distances",
+  "data_kind": "Simulation from synthetic orbital elements, not observed Starlink satellite data",
+  "orbital_planes": 12,
+  "satellites_per_plane": 12,
+  "satellites": 144,
+  "nominal_altitude_km": 550,
+  "inclination_deg": 53.0,
+  "mean_motion_revolutions_per_day": 15.054919742722495,
+  "eccentricity": 1e-07,
+  "mean_motion_rule": "Kepler mean motion from nominal 550 km altitude and WGS72 gravitational parameter; SGP4 osculating altitude varies",
+  "argument_of_perigee_deg": 0,
+  "raan_spacing_deg": 30,
+  "phasing": "Odd indexed planes offset by half a slot (15 degrees)",
+  "synthetic_epoch_utc": "2000-01-01T00:00:00+00:00",
+  "propagator": "SGP4",
+  "gravity_model": "WGS72",
+  "coordinate_frame": "TEME",
+  "numpy_version": "2.2.4",
+  "sgp4_version": "2.25",
+  "duration_seconds": 86400,
+  "snapshot_interval_seconds": 60,
+  "snapshots": 1441,
+  "includes_start_and_end": true,
+  "file_mapping": "result{k}.csv corresponds to (k-1)*snapshot_interval_seconds",
+  "csv_format": "144x144, comma separated, no header or row labels, %.6g",
+  "node_order": "node_id = plane_index*12 + slot_index, both indices zero based",
+  "matrix_value": "Euclidean ISL distance in meters; 0 for absent links and diagonal",
+  "symmetric": true,
+  "link_rule": "Undirected plus-grid: next/previous slot and matching slot in next/previous plane, cyclic boundaries",
+  "visibility_rule": "Minimum Earth-centered radius along link segment >= 6378135+80000 meters",
+  "minimum_positive_distance_m_unrounded": 390571.5954069841,
+  "maximum_positive_distance_m_unrounded": 4829189.726421071,
+  "all_snapshots_connected": true,
+  "edge_count_range": [
+    288,
+    288
+  ],
+  "degree_range": [
+    4,
+    4
+  ],
+  "scope": "Satellite-to-satellite links only; no ground stations, congestion, or packet traffic",
+  "integration_note": "Existing loader accepts values >1 but does not consume distances as delay or advance snapshots automatically",
+  "references": [
+    "https://github.com/rohitkotanc/satellite-network-simulations/blob/main/starlink/udp-routing-performance/network-generation/main_starlink_custom.py",
+    "https://github.com/snkas/hypatia/blob/master/satgenpy/satgen/tles/generate_tles_from_scratch.py",
+    "https://github.com/snkas/hypatia/blob/master/satgenpy/satgen/isls/generate_plus_grid_isls.py",
+    "https://pypi.org/project/sgp4/"
+  ]
+}

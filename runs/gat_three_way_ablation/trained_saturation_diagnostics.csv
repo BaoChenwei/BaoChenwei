@@ -1,0 +1,4 @@
+﻿variant,median_saturated_hidden_fraction,neighbor_blocked_at_tanh_count,current_pre_tanh_insensitive_count
+one_no_self,0.03787878787878788,0,198
+two_no_self,1.0,0,0
+two_self_residual,1.0,70,31

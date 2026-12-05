@@ -1,0 +1,92 @@
+
+================================================================================
+设备信息 (Device Information)
+================================================================================
+PyTorch版本: 2.6.0+cu124
+PyTorch编译的CUDA版本: 12.4
+✓ nvidia-smi可用（NVIDIA驱动已安装）
+  系统CUDA版本: | NVIDIA-SMI 572.83                 Driver Version: 572.83         CUDA Version: 12.8     |
+
+✗ CUDA可用: 否
+使用设备: CPU
+CPU线程数: 1
+
+诊断信息:
+  PyTorch无法检测到CUDA
+  PyTorch版本: 2.6.0+cu124, CUDA版本: 12.4
+    系统CUDA版本: | NVIDIA-SMI 572.83                 Driver Version: 572.83         CUDA Version: 12.8     |
+
+环境变量 CUDA_VISIBLE_DEVICES: 未设置
+================================================================================
+
+  已设置中文字体: SimSun
+  已设置英文字体: Times New Roman
+============================================================
+使用算法: GAT-DDQN (图注意力网络 + Double DQN)
+============================================================
+Current Time = 20:57:06
+Environment reset
+训练结果将保存到: training_results_GAT-DDQN_20261130_205707.csv
+
+================================================================================
+训练配置信息:
+  - 训练轮数: 1
+  - 每轮最大时间步: 40
+  - 网络节点数: 66
+  - 批次大小: 4
+  - 使用GAT: 1
+  - GAT网络数量: 66 (每个节点一个)
+  - 预计每个时间步耗时: 可能较长（取决于网络规模）
+  - 建议: 如果运行过慢，可以减少节点数或批次大小
+  - 计算设备: CPU
+================================================================================
+
+---------- Episode: 1 /1 | 开始时间: 20:57:07 ----------
+  Time step    1/40 | 已用时间: 0.0s | 交付:     0/   56 (  0.0%) | Epsilon: 0.7000
+  开始执行第一个时间步的 updateWhole...
+  Time step    5/40 | 已用时间: 0.1s | 交付:     0/   56 (  0.0%) | Epsilon: 0.5906
+  Time step   10/40 | 已用时间: 0.1s | 交付:     1/   56 (  1.8%) | Epsilon: 0.5199
+  Time step   15/40 | 已用时间: 0.2s | 交付:     3/   56 (  5.4%) | Epsilon: 0.4204
+  Time step   20/40 | 已用时间: 0.3s | 交付:     3/   56 (  5.4%) | Epsilon: 0.3400
+  Time step   25/40 | 已用时间: 0.6s | 交付:     3/   56 (  5.4%) | Epsilon: 0.2749
+  Time step   30/40 | 已用时间: 0.9s | 交付:     3/   56 (  5.4%) | Epsilon: 0.2223
+  Time step   35/40 | 已用时间: 1.3s | 交付:     3/   56 (  5.4%) | Epsilon: 0.1797
+  Time step   40/40 | 已用时间: 1.8s | 交付:     3/   56 (  5.4%) | Epsilon: 0.1453
+  Episode 1 完成时间: 20:57:09 | 耗时: 1.87 秒 (0.03 分钟)
+avg deliv time: 21.666666666666668
+
+================================================================================
+Episode 1 完成统计:
+  总时间步数: 40
+  训练时间: 1.87 秒
+  数据包交付: 3/56
+  平均交付时间: 21.67 步
+  平均奖励: 66.9880
+  最大队列长度: 3
+  平均队列长度: 1.07
+  节点拥塞率: 0.00%
+  空节点百分比: 90.91%
+  拒绝率: 0.0000
+  Epsilon: 0.139304
+================================================================================
+
+  ✓ 结果已保存到CSV: Episode 1
+Environment reset
+
+训练完成！所有结果已保存到: training_results_GAT-DDQN_20261130_205707.csv
+负载测试记录将保存到: D:\Intelligent-Inter-Satellite-Routing-main\DDQN-Project-Doctor\runs\gat_ddqn_selected_20261130\verification\standalone_gat\GAT-DDQN_test_20261130_205707.csv
+---------- Testing: 48  ----------
+Environment reset
+start Time = 20:57:06
+Train End Time = 20:57:09
+Whole End Time = 20:57:09
+数据已保存: D:\Intelligent-Inter-Satellite-Routing-main\DDQN-Project-Doctor\runs\gat_ddqn_selected_20261130\verification\standalone_gat\dqn_avg_deliv.npy
+图片已保存: D:\Intelligent-Inter-Satellite-Routing-main\DDQN-Project-Doctor\runs\gat_ddqn_selected_20261130\verification\standalone_gat\dqn_avg_deliv_plot.png
+数据已保存: D:\Intelligent-Inter-Satellite-Routing-main\DDQN-Project-Doctor\runs\gat_ddqn_selected_20261130\verification\standalone_gat\dqn_maxNumPkts.npy
+图片已保存: D:\Intelligent-Inter-Satellite-Routing-main\DDQN-Project-Doctor\runs\gat_ddqn_selected_20261130\verification\standalone_gat\dqn_maxNumPkts_plot.png
+数据已保存: D:\Intelligent-Inter-Satellite-Routing-main\DDQN-Project-Doctor\runs\gat_ddqn_selected_20261130\verification\standalone_gat\dqn_avg_capac.npy
+图片已保存: D:\Intelligent-Inter-Satellite-Routing-main\DDQN-Project-Doctor\runs\gat_ddqn_selected_20261130\verification\standalone_gat\dqn_avg_capac_plot.png
+数据已保存: D:\Intelligent-Inter-Satellite-Routing-main\DDQN-Project-Doctor\runs\gat_ddqn_selected_20261130\verification\standalone_gat\dqn_avg_idle.npy
+图片已保存: D:\Intelligent-Inter-Satellite-Routing-main\DDQN-Project-Doctor\runs\gat_ddqn_selected_20261130\verification\standalone_gat\dqn_avg_idle_plot.png
+数据已保存: D:\Intelligent-Inter-Satellite-Routing-main\DDQN-Project-Doctor\runs\gat_ddqn_selected_20261130\verification\standalone_gat\dqn_avg_empty.npy
+图片已保存: D:\Intelligent-Inter-Satellite-Routing-main\DDQN-Project-Doctor\runs\gat_ddqn_selected_20261130\verification\standalone_gat\dqn_avg_empty_plot.png

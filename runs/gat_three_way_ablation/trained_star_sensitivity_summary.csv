@@ -1,0 +1,6 @@
+﻿,neighbor_queue_delta,neighbor_queue_delta,neighbor_queue_delta,current_queue_delta,current_queue_delta,current_queue_delta
+,min,median,max,min,median,max
+variant,,,,,,
+one_no_self,0.0,14.847011811837248,751.6103689498082,0.0,0.0,6.821210263296962e-13
+two_no_self,0.0,0.0,0.0,0.0,21.589618253243287,1021.4449712945145
+two_self_residual,0.0,0.0,717.5094336558818,0.0,17.351635221568245,1645.8113130331003

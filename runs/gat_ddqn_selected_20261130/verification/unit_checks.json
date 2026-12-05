@@ -1,0 +1,41 @@
+{
+  "passed": 22,
+  "checks": [
+    "seed 11: retained checkpoint Q values unchanged",
+    "seed 11: no direct-state branch parameters",
+    "seed 29: retained checkpoint Q values unchanged",
+    "seed 29: no direct-state branch parameters",
+    "seed 47: retained checkpoint Q values unchanged",
+    "seed 47: no direct-state branch parameters",
+    "one-hop queues and deferred packets included; outside rows zero",
+    "only one-hop induced edges and link delays captured",
+    "next observation recenters at the chosen action",
+    "replay freezes current and next graph independently",
+    "no implicit self-loop or isolated-node feature aggregation",
+    "bootstrap ignores live topology and excludes self action",
+    "terminal bootstrap remains zero",
+    "DQN: all destination models trained",
+    "DQN: finite trained weights",
+    "DQN: evaluation disables dropout and freezes weights",
+    "DDQN: all destination models trained",
+    "DDQN: finite trained weights",
+    "DDQN: evaluation disables dropout and freezes weights",
+    "GAT-DDQN: all destination models trained",
+    "GAT-DDQN: finite trained weights",
+    "GAT-DDQN: evaluation disables dropout and freezes weights"
+  ],
+  "training": [
+    {
+      "algorithm": "DQN",
+      "updated_destinations": 12
+    },
+    {
+      "algorithm": "DDQN",
+      "updated_destinations": 12
+    },
+    {
+      "algorithm": "GAT-DDQN",
+      "updated_destinations": 12
+    }
+  ]
+}

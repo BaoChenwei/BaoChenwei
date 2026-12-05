@@ -1,0 +1,229 @@
+{
+  "source_tle": "D:\\Intelligent-Inter-Satellite-Routing-main\\DDQN-Project-Doctor\\TLE_data\\Starlink\\2026-12-01\\starlink_epoch_2026-11-30.tle",
+  "source_sha256": "93534a2de9e52ac5061c11fd9ce0fd5901d508276ad5759aef1880c1071e25dd",
+  "output_tle": "starlink_70sat_10planes_7each.tle",
+  "output_sha256": "b075c8e494a98b954f9dcfe063c9ab646d31c4b7be9139ab313827c941cf7de4",
+  "satellites": 70,
+  "planes": 10,
+  "satellites_per_plane": 7,
+  "common_epoch_utc": "2026-11-30T12:00:00+00:00",
+  "source_filter": {
+    "height_km": [
+      450,
+      550
+    ],
+    "inclination_deg": [
+      48,
+      58
+    ]
+  },
+  "final_height_filter_km": [
+    462,
+    464
+  ],
+  "actual_height_at_original_tle_epoch_range_km": [
+    462.84754738228753,
+    463.16089289929783
+  ],
+  "height_definition": "WGS72 recovered mean semimajor axis minus 6378.135 km; not instantaneous geodetic altitude",
+  "ideal_raan_spacing_deg": 36,
+  "actual_raan_gap_range_deg": [
+    35.832266196586744,
+    36.13164957519871
+  ],
+  "maximum_raan_gap_error_deg": 0.16773380341325606,
+  "selection": "Distinct source satellite records; assignment favors spread of mean argument of latitude within each plane",
+  "validation": {
+    "all_records_unchanged_from_source": true,
+    "all_tle_checksums_valid": true,
+    "unique_norad_ids": 70,
+    "every_plane_has_seven_satellites": true,
+    "every_plane_maximum_normal_difference_below_1deg": true,
+    "all_selected_plane_center_gaps_within_1deg_of_36deg": true
+  },
+  "sampled_24hour_checks": [
+    {
+      "time_utc": "2026-11-30T12:00:00+00:00",
+      "gap_min_deg": 35.832266196586744,
+      "gap_max_deg": 36.13164957519871,
+      "mean_element_height_min_km": 462.84156152830496,
+      "mean_element_height_max_km": 463.1608993826876
+    },
+    {
+      "time_utc": "2026-11-30T18:00:00+00:00",
+      "gap_min_deg": 35.8323681823164,
+      "gap_max_deg": 36.13168025026829,
+      "mean_element_height_min_km": 462.80569637670186,
+      "mean_element_height_max_km": 463.09085909313876
+    },
+    {
+      "time_utc": "2026-12-01T00:00:00+00:00",
+      "gap_min_deg": 35.83246893810906,
+      "gap_max_deg": 36.13171270646728,
+      "mean_element_height_min_km": 462.7664386879655,
+      "mean_element_height_max_km": 463.0648819804373
+    },
+    {
+      "time_utc": "2026-12-01T06:00:00+00:00",
+      "gap_min_deg": 35.83256846396475,
+      "gap_max_deg": 36.13174694379552,
+      "mean_element_height_min_km": 462.72716508358866,
+      "mean_element_height_max_km": 463.06614686766534
+    },
+    {
+      "time_utc": "2026-12-01T12:00:00+00:00",
+      "gap_min_deg": 35.832666759883466,
+      "gap_max_deg": 36.13178296225311,
+      "mean_element_height_min_km": 462.68787554902104,
+      "mean_element_height_max_km": 463.0674117383971
+    }
+  ],
+  "limitations": [
+    "Plane IDs are geometric groups, not official operator plane assignments",
+    "All orbital elements are unchanged; no exact Walker geometry was imposed",
+    "Within-plane satellite phases are not necessarily uniform; phase-gap statistics are provided",
+    "No network links, traffic or simulator integration are included"
+  ],
+  "plane_summaries": [
+    {
+      "plane_id": "plane01",
+      "source_group_id": "P001",
+      "satellite_count": 7,
+      "center_raan_deg": 1.7854085311864352,
+      "center_inclination_deg": 53.15786082059813,
+      "maximum_within_plane_normal_separation_deg": 0.4927636897147232,
+      "height_min_km": 462.93284569359554,
+      "height_max_km": 463.04490138118524,
+      "height_mean_km": 462.991817052237,
+      "in_plane_phase_gap_min_deg": 46.510064122427636,
+      "in_plane_phase_gap_max_deg": 58.22168573478723,
+      "raan_gap_to_next_plane_deg": 35.88885328520058
+    },
+    {
+      "plane_id": "plane02",
+      "source_group_id": "P017",
+      "satellite_count": 7,
+      "center_raan_deg": 37.674261816387016,
+      "center_inclination_deg": 53.16239305223967,
+      "maximum_within_plane_normal_separation_deg": 0.5723021424731997,
+      "height_min_km": 462.983834447726,
+      "height_max_km": 463.16089289929783,
+      "height_mean_km": 463.0176773667013,
+      "in_plane_phase_gap_min_deg": 11.13764500664388,
+      "in_plane_phase_gap_max_deg": 174.70123399377457,
+      "raan_gap_to_next_plane_deg": 35.94983077260002
+    },
+    {
+      "plane_id": "plane03",
+      "source_group_id": "P036",
+      "satellite_count": 7,
+      "center_raan_deg": 73.62409258898704,
+      "center_inclination_deg": 53.15721216063019,
+      "maximum_within_plane_normal_separation_deg": 0.3368614966132324,
+      "height_min_km": 462.93471912178904,
+      "height_max_km": 463.01292554103986,
+      "height_mean_km": 462.9678179563918,
+      "in_plane_phase_gap_min_deg": 46.126189299516945,
+      "in_plane_phase_gap_max_deg": 58.11387844592923,
+      "raan_gap_to_next_plane_deg": 36.10863760927886
+    },
+    {
+      "plane_id": "plane04",
+      "source_group_id": "P054",
+      "satellite_count": 7,
+      "center_raan_deg": 109.7327301982659,
+      "center_inclination_deg": 53.155940938401756,
+      "maximum_within_plane_normal_separation_deg": 0.38404953906746364,
+      "height_min_km": 462.9318318089293,
+      "height_max_km": 462.97130840338207,
+      "height_mean_km": 462.9497797396527,
+      "in_plane_phase_gap_min_deg": 46.24770132567181,
+      "in_plane_phase_gap_max_deg": 58.16967532995878,
+      "raan_gap_to_next_plane_deg": 36.12076218099685
+    },
+    {
+      "plane_id": "plane05",
+      "source_group_id": "P073",
+      "satellite_count": 7,
+      "center_raan_deg": 145.85349237926275,
+      "center_inclination_deg": 53.15596820437923,
+      "maximum_within_plane_normal_separation_deg": 0.4985015658587469,
+      "height_min_km": 462.84754738228753,
+      "height_max_km": 462.97154277579955,
+      "height_mean_km": 462.9324007837342,
+      "in_plane_phase_gap_min_deg": 45.95930916011246,
+      "in_plane_phase_gap_max_deg": 58.19060400379004,
+      "raan_gap_to_next_plane_deg": 35.99211241703392
+    },
+    {
+      "plane_id": "plane06",
+      "source_group_id": "P093",
+      "satellite_count": 7,
+      "center_raan_deg": 181.84560479629667,
+      "center_inclination_deg": 53.15766895920275,
+      "maximum_within_plane_normal_separation_deg": 0.3985583925845186,
+      "height_min_km": 462.91757786654074,
+      "height_max_km": 463.06135154813575,
+      "height_mean_km": 462.97031556755337,
+      "in_plane_phase_gap_min_deg": 23.189308426822095,
+      "in_plane_phase_gap_max_deg": 104.19854118490693,
+      "raan_gap_to_next_plane_deg": 35.94129268461066
+    },
+    {
+      "plane_id": "plane07",
+      "source_group_id": "P112",
+      "satellite_count": 7,
+      "center_raan_deg": 217.78689748090733,
+      "center_inclination_deg": 53.15760715572125,
+      "maximum_within_plane_normal_separation_deg": 0.5700524554043314,
+      "height_min_km": 462.9709102201454,
+      "height_max_km": 463.0040921549146,
+      "height_mean_km": 462.9947160097992,
+      "in_plane_phase_gap_min_deg": 11.664588656018395,
+      "in_plane_phase_gap_max_deg": 150.99106436148338,
+      "raan_gap_to_next_plane_deg": 35.832266196586744
+    },
+    {
+      "plane_id": "plane08",
+      "source_group_id": "P127",
+      "satellite_count": 7,
+      "center_raan_deg": 253.61916367749407,
+      "center_inclination_deg": 53.161690355521564,
+      "maximum_within_plane_normal_separation_deg": 0.2782125031738504,
+      "height_min_km": 462.96413045284567,
+      "height_max_km": 463.01875005573226,
+      "height_mean_km": 462.9955651621015,
+      "in_plane_phase_gap_min_deg": 11.584916809188314,
+      "in_plane_phase_gap_max_deg": 127.51463977883833,
+      "raan_gap_to_next_plane_deg": 36.12017286423688
+    },
+    {
+      "plane_id": "plane09",
+      "source_group_id": "P141",
+      "satellite_count": 7,
+      "center_raan_deg": 289.73933654173095,
+      "center_inclination_deg": 53.159992430242966,
+      "maximum_within_plane_normal_separation_deg": 0.4052568088312311,
+      "height_min_km": 462.86619557626483,
+      "height_max_km": 463.00396975333734,
+      "height_mean_km": 462.94593466261955,
+      "in_plane_phase_gap_min_deg": 11.538999559319361,
+      "in_plane_phase_gap_max_deg": 150.6740992001075,
+      "raan_gap_to_next_plane_deg": 36.13164957519871
+    },
+    {
+      "plane_id": "plane10",
+      "source_group_id": "P154",
+      "satellite_count": 7,
+      "center_raan_deg": 325.87098611692966,
+      "center_inclination_deg": 53.160021169131994,
+      "maximum_within_plane_normal_separation_deg": 0.43959556184132037,
+      "height_min_km": 462.96930014723694,
+      "height_max_km": 463.0355014893555,
+      "height_mean_km": 463.00151525933416,
+      "in_plane_phase_gap_min_deg": 34.69302739617015,
+      "in_plane_phase_gap_max_deg": 69.79153879298309,
+      "raan_gap_to_next_plane_deg": 35.91442241425676
+    }
+  ]
+}

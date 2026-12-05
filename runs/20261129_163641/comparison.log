@@ -1,0 +1,291 @@
+
+================================================================================
+设备信息 (Device Information)
+================================================================================
+PyTorch版本: 2.6.0+cu124
+PyTorch编译的CUDA版本: 12.4
+✓ nvidia-smi可用（NVIDIA驱动已安装）
+  系统CUDA版本: | NVIDIA-SMI 572.83                 Driver Version: 572.83         CUDA Version: 12.8     |
+
+✓ CUDA可用: 是
+可用GPU数量: 1
+  GPU 0: NVIDIA GeForce RTX 4060 Laptop GPU
+    内存: 8.00 GB
+    计算能力: 8.9
+
+当前使用GPU: 0
+GPU名称: NVIDIA GeForce RTX 4060 Laptop GPU
+已分配内存: 0.00 GB
+已保留内存: 0.00 GB
+
+环境变量 CUDA_VISIBLE_DEVICES: 未设置
+================================================================================
+
+  已设置中文字体: SimSun
+  已设置英文字体: Times New Roman
+================================================================================
+算法对比系统
+将依次运行 DQN、DDQN、GAT+DDQN 三种方法
+================================================================================
+开始时间: 2026-11-29 16:36:43
+
+================================================================================
+开始运行算法: DQN
+================================================================================
+
+训练结果将保存到: DQN_20261129_1636.csv
+Environment reset
+  初始化奖励计算成功
+
+开始训练 DQN...
+  配置信息:
+    - 训练轮数: 3
+    - 每轮最大时间步: 20
+    - 网络节点数: 66
+    - 批次大小: 16
+    - 使用GAT: 0
+    - 计算设备: CUDA
+    - GPU名称: NVIDIA GeForce RTX 4060 Laptop GPU
+---------- DQN Episode: 1/3 ----------
+  Episode 1 开始时间: 16:36:44
+  Time step    1/20 | 已用时间: 0.0s | 交付:     0 | Epsilon: 0.7000
+  开始执行第一个时间步的 updateWhole...
+  Time step    5/20 | 已用时间: 1.2s | 交付:    39 | Epsilon: 0.6162
+  Time step   10/20 | 已用时间: 2.1s | 交付:    52 | Epsilon: 0.4776
+  Time step   15/20 | 已用时间: 3.3s | 交付:    80 | Epsilon: 0.3862
+  Time step   20/20 | 已用时间: 4.3s | 交付:   106 | Epsilon: 0.3123
+  Episode 1 完成时间: 16:36:49 | 耗时: 4.54 秒 (0.08 分钟)
+avg deliv time: 20.064814814814813
+Episode 1 | 交付: 108/3000 | 平均交付时间: 20.06 步 | Epsilon: 0.299281
+Environment reset
+---------- DQN Episode: 2/3 ----------
+  Episode 2 开始时间: 16:36:49
+  Time step    1/20 | 已用时间: 0.0s | 交付:     0 | Epsilon: 0.2993
+  开始执行第一个时间步的 updateWhole...
+  Time step    5/20 | 已用时间: 2.0s | 交付:    41 | Epsilon: 0.2525
+  Time step   10/20 | 已用时间: 3.5s | 交付:    51 | Epsilon: 0.2042
+  Time step   15/20 | 已用时间: 6.5s | 交付:    81 | Epsilon: 0.1651
+  Time step   20/20 | 已用时间: 11.2s | 交付:   135 | Epsilon: 0.1335
+  Episode 2 完成时间: 16:37:01 | 耗时: 12.17 秒 (0.20 分钟)
+avg deliv time: 23.70945945945946
+Episode 2 | 交付: 148/3000 | 平均交付时间: 23.71 步 | Epsilon: 0.127956
+Environment reset
+---------- DQN Episode: 3/3 ----------
+  Episode 3 开始时间: 16:37:01
+  Time step    1/20 | 已用时间: 0.0s | 交付:     0 | Epsilon: 0.1280
+  开始执行第一个时间步的 updateWhole...
+  Time step    5/20 | 已用时间: 5.0s | 交付:   148 | Epsilon: 0.1080
+  Time step   10/20 | 已用时间: 10.1s | 交付:   226 | Epsilon: 0.0873
+  Time step   15/20 | 已用时间: 16.2s | 交付:   331 | Epsilon: 0.0706
+  Time step   20/20 | 已用时间: 22.1s | 交付:   425 | Epsilon: 0.0571
+  Episode 3 完成时间: 16:37:25 | 耗时: 23.36 秒 (0.39 分钟)
+avg deliv time: 19.403973509933774
+Episode 3 | 交付: 453/3000 | 平均交付时间: 19.40 步 | Epsilon: 0.054707
+Environment reset
+
+DQN 训练完成！
+
+开始测试 DQN...
+  测试负载: 500
+Environment reset
+avg deliv time: 17.181818181818183
+  测试负载: 1000
+Environment reset
+avg deliv time: 16.245535714285715
+  测试负载: 1500
+Environment reset
+avg deliv time: 16.7703488372093
+  测试负载: 2000
+Environment reset
+avg deliv time: 16.05581395348837
+  测试负载: 2500
+Environment reset
+avg deliv time: 15.44
+DQN 测试完成！
+
+
+================================================================================
+开始运行算法: DDQN
+================================================================================
+
+训练结果将保存到: DDQN_20261129_1637.csv
+Environment reset
+  初始化奖励计算成功
+
+开始训练 DDQN...
+  配置信息:
+    - 训练轮数: 3
+    - 每轮最大时间步: 20
+    - 网络节点数: 66
+    - 批次大小: 16
+    - 使用GAT: 0
+    - 计算设备: CUDA
+    - GPU名称: NVIDIA GeForce RTX 4060 Laptop GPU
+---------- DDQN Episode: 1/3 ----------
+  Episode 1 开始时间: 16:37:45
+  Time step    1/20 | 已用时间: 0.0s | 交付:     0 | Epsilon: 0.7000
+  开始执行第一个时间步的 updateWhole...
+  Time step    5/20 | 已用时间: 1.8s | 交付:    46 | Epsilon: 0.6162
+  Time step   10/20 | 已用时间: 2.9s | 交付:    63 | Epsilon: 0.4776
+  Time step   15/20 | 已用时间: 4.5s | 交付:    86 | Epsilon: 0.3862
+  Time step   20/20 | 已用时间: 6.3s | 交付:   102 | Epsilon: 0.3258
+  Episode 1 完成时间: 16:37:52 | 耗时: 6.61 秒 (0.11 分钟)
+avg deliv time: 16.90566037735849
+Episode 1 | 交付: 106/3000 | 平均交付时间: 16.91 步 | Epsilon: 0.299281
+Environment reset
+---------- DDQN Episode: 2/3 ----------
+  Episode 2 开始时间: 16:37:52
+  Time step    1/20 | 已用时间: 0.0s | 交付:     0 | Epsilon: 0.2993
+  开始执行第一个时间步的 updateWhole...
+  Time step    5/20 | 已用时间: 2.2s | 交付:    42 | Epsilon: 0.2525
+  Time step   10/20 | 已用时间: 4.2s | 交付:    62 | Epsilon: 0.2042
+  Time step   15/20 | 已用时间: 9.0s | 交付:    96 | Epsilon: 0.1651
+  Time step   20/20 | 已用时间: 15.8s | 交付:   143 | Epsilon: 0.1335
+  Episode 2 完成时间: 16:38:09 | 耗时: 17.49 秒 (0.29 分钟)
+avg deliv time: 22.453416149068325
+Episode 2 | 交付: 161/3000 | 平均交付时间: 22.45 步 | Epsilon: 0.127956
+Environment reset
+---------- DDQN Episode: 3/3 ----------
+  Episode 3 开始时间: 16:38:09
+  Time step    1/20 | 已用时间: 0.0s | 交付:     0 | Epsilon: 0.1280
+  开始执行第一个时间步的 updateWhole...
+  Time step    5/20 | 已用时间: 7.4s | 交付:   174 | Epsilon: 0.1080
+  Time step   10/20 | 已用时间: 14.9s | 交付:   250 | Epsilon: 0.0873
+  Time step   15/20 | 已用时间: 23.0s | 交付:   354 | Epsilon: 0.0706
+  Time step   20/20 | 已用时间: 30.7s | 交付:   450 | Epsilon: 0.0571
+  Episode 3 完成时间: 16:38:41 | 耗时: 31.65 秒 (0.53 分钟)
+avg deliv time: 18.09433962264151
+Episode 3 | 交付: 477/3000 | 平均交付时间: 18.09 步 | Epsilon: 0.054707
+Environment reset
+
+DDQN 训练完成！
+
+开始测试 DDQN...
+  测试负载: 500
+Environment reset
+avg deliv time: 18.19298245614035
+  测试负载: 1000
+Environment reset
+avg deliv time: 17.60546875
+  测试负载: 1500
+Environment reset
+avg deliv time: 16.020408163265305
+  测试负载: 2000
+Environment reset
+avg deliv time: 15.9186295503212
+  测试负载: 2500
+Environment reset
+avg deliv time: 16.414141414141415
+DDQN 测试完成！
+
+
+================================================================================
+开始运行算法: GAT+DDQN
+================================================================================
+
+训练结果将保存到: GAT+DDQN_20261129_1638.csv
+Environment reset
+  网络节点数: 66
+  批次大小: 16
+  GAT网络内存估算: ~0.02 MB (邻接矩阵)
+  邻接矩阵形状: (66, 66), 节点数: 66
+  初始化奖励计算成功
+
+开始训练 GAT+DDQN...
+  配置信息:
+    - 训练轮数: 3
+    - 每轮最大时间步: 20
+    - 网络节点数: 66
+    - 批次大小: 16
+    - 使用GAT: 1
+    - GAT网络数量: 66 (每个节点一个)
+    - 预计每个时间步耗时: 可能较长（取决于网络规模）
+    - 计算设备: CUDA
+    - GPU名称: NVIDIA GeForce RTX 4060 Laptop GPU
+---------- GAT+DDQN Episode: 1/3 ----------
+  Episode 1 开始时间: 16:39:00
+  Time step    1/20 | 已用时间: 0.0s | 交付:     0 | Epsilon: 0.7000
+  开始执行第一个时间步的 updateWhole...
+  Time step    5/20 | 已用时间: 2.2s | 交付:    37 | Epsilon: 0.6162
+  Time step   10/20 | 已用时间: 3.7s | 交付:    52 | Epsilon: 0.4776
+  Time step   15/20 | 已用时间: 6.1s | 交付:    78 | Epsilon: 0.3862
+  Time step   20/20 | 已用时间: 8.4s | 交付:    91 | Epsilon: 0.3258
+  Episode 1 完成时间: 16:39:09 | 耗时: 8.87 秒 (0.15 分钟)
+avg deliv time: 18.3125
+Episode 1 | 交付: 96/3000 | 平均交付时间: 18.31 步 | Epsilon: 0.299281
+Environment reset
+---------- GAT+DDQN Episode: 2/3 ----------
+  Episode 2 开始时间: 16:39:09
+  Time step    1/20 | 已用时间: 0.0s | 交付:     0 | Epsilon: 0.2993
+  开始执行第一个时间步的 updateWhole...
+  Time step    5/20 | 已用时间: 3.8s | 交付:    45 | Epsilon: 0.2635
+  Time step   10/20 | 已用时间: 6.3s | 交付:    65 | Epsilon: 0.2042
+  Time step   15/20 | 已用时间: 11.9s | 交付:    96 | Epsilon: 0.1651
+  Time step   20/20 | 已用时间: 18.8s | 交付:   145 | Epsilon: 0.1335
+  Episode 2 完成时间: 16:39:29 | 耗时: 20.27 秒 (0.34 分钟)
+avg deliv time: 22.627450980392158
+Episode 2 | 交付: 153/3000 | 平均交付时间: 22.63 步 | Epsilon: 0.127956
+Environment reset
+---------- GAT+DDQN Episode: 3/3 ----------
+  Episode 3 开始时间: 16:39:29
+  Time step    1/20 | 已用时间: 0.0s | 交付:     0 | Epsilon: 0.1280
+  开始执行第一个时间步的 updateWhole...
+  Time step    5/20 | 已用时间: 8.1s | 交付:   146 | Epsilon: 0.1080
+  Time step   10/20 | 已用时间: 15.8s | 交付:   226 | Epsilon: 0.0873
+  Time step   15/20 | 已用时间: 24.4s | 交付:   347 | Epsilon: 0.0706
+  Time step   20/20 | 已用时间: 33.5s | 交付:   441 | Epsilon: 0.0571
+  Episode 3 完成时间: 16:40:04 | 耗时: 35.43 秒 (0.59 分钟)
+avg deliv time: 19.138528138528137
+Episode 3 | 交付: 462/3000 | 平均交付时间: 19.14 步 | Epsilon: 0.054707
+Environment reset
+
+GAT+DDQN 训练完成！
+
+开始测试 GAT+DDQN...
+  测试负载: 500
+Environment reset
+avg deliv time: 16.43362831858407
+  测试负载: 1000
+Environment reset
+avg deliv time: 16.88105726872247
+  测试负载: 1500
+Environment reset
+avg deliv time: 16.56386292834891
+  测试负载: 2000
+Environment reset
+avg deliv time: 15.890995260663507
+  测试负载: 2500
+Environment reset
+avg deliv time: 16.391120507399577
+GAT+DDQN 测试完成！
+
+
+生成对比图表...
+  ✓ 平均交付时间对比图已保存: comparison_avg_deliv_20261129_1636.png
+  ✓ 最大队列长度对比图已保存: comparison_maxNumPkts_20261129_1636.png
+  ✓ 算法对比：平均队列长度 vs 网络负载已保存: comparison_avg_q_len_20261129_1636.png
+  ✓ 算法对比：节点拥塞率 vs 网络负载已保存: comparison_avg_perc_at_capacity_20261129_1636.png
+  ✓ 算法对比：拒绝率 vs 网络负载已保存: comparison_rejection_rate_20261129_1636.png
+  ✓ 平均决策时间对比图已保存: comparison_decision_time_20261129_1636.png
+  ✓ 训练过程平均交付时间对比图已保存: comparison_train_avg_deliv_20261129_1636.png
+  ✓ 训练过程奖励对比图已保存: comparison_train_reward_20261129_1636.png
+
+所有对比图表已生成完成！
+对比数据已保存到 comparison/ 目录（包含 .npy 和 .png 文件，时间戳: 20261129_1636）
+
+已恢复原始配置文件 Setting.json
+
+================================================================================
+算法对比完成！
+总耗时: 4.06 分钟 (243.48 秒)
+开始时间: 2026-11-29 16:36:43
+结束时间: 2026-11-29 16:40:46
+================================================================================
+
+简要对比结果（测试阶段平均交付时间）:
+  DQN         : 16.34 时间步
+  DDQN        : 16.83 时间步
+  GAT+DDQN    : 16.43 时间步
+
+对比图表已保存到: D:\Intelligent-Inter-Satellite-Routing-main\DDQN-Project-Doctor\plots/comparison/
+对比数据已保存到: plots/comparison/

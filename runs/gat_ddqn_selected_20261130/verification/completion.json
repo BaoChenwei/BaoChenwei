@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "production_comparison": true,
+  "standalone_algorithms": [
+    "DQN",
+    "DDQN",
+    "GAT-DDQN"
+  ],
+  "csv_plots": true,
+  "root_configuration_unchanged": true,
+  "source_sha256": {
+    "GAT_DQN.py": "e07f454524fd642d8103a8a720099535674fd66182a71569907b156bc3bce79f",
+    "neural_network.py": "ac30ca3646d9c42c7e748cb4b4353223e9d7539f28128c126eeca2dcb87ec2ec",
+    "our_env.py": "c1fdab555475b115c6ea999393a45f01df926f224470cb55e57d957d20dbdf2a",
+    "our_agent.py": "361be3ae4ceb3b82c1b1cf83ed39c34609173fa39b8632bfb7f1f1b2bd4b1b07",
+    "replay_memory.py": "faa2fc97bcf4d9572c3b58a8ad586293a2ab5432c0dcd810807bfcfc3a03897b",
+    "DQN.py": "6c66267acf17d7a6a2198d34d434b20b49e67a2d673e3caaa92e0563e01376a4",
+    "Packet.py": "0e8136c000254e37f1cca5388082f375d3538f186d8223b6c87ad5fbd43774fd",
+    "dynetwork.py": "d2de6378d5459eeb88b9ef6dc6cbeee9acaab6a024f4251c750428c9b7abe73e",
+    "satellite_graphy.py": "d93985256f1214fc9c10b2a9c8535f9208375b0ed60d747c6089dec659679ce7",
+    "UpdateEdges.py": "a6cc04096bc488133c536da634eeb79de4f84eaa3505ade99f757b2c1d10ec82",
+    "routing_metrics.py": "d9d397fc376850fcd519452ee6a8099030be5e1e6a16aedda9840ce2a3a1eb86",
+    "compare_algorithms.py": "50fc2eb1a0132ffe3e0b47ab39d65b52298e9c5952370e4f52de2c880028e9d3",
+    "compare_from_csv.py": "e32905a3e642de3b6faff98eb0fa241d1f34ac081e2c5745ab79c16019d3b752",
+    "DeepQSimulation.py": "9e9d5a766d88e519c8c6ef3c6977872c3a33be1d426dd6d1199a4d5829359617",
+    "device_utils.py": "f7af4e1fa1c297281da4e7c5ac26ec426fbac73979685e66b1d0ffd4bd99c443"
+  }
+}

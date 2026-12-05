@@ -1,0 +1,82 @@
+[
+  {
+    "figure": "test_avg_delivery_time",
+    "collision_exit": 0,
+    "text_exit": 0
+  },
+  {
+    "figure": "test_avg_queue_length",
+    "collision_exit": 0,
+    "text_exit": 0
+  },
+  {
+    "figure": "test_decision_time",
+    "collision_exit": 0,
+    "text_exit": 0
+  },
+  {
+    "figure": "test_max_queue_length",
+    "collision_exit": 0,
+    "text_exit": 0
+  },
+  {
+    "figure": "test_max_queue_length_difference_vs_dqn",
+    "collision_exit": 0,
+    "text_exit": 0
+  },
+  {
+    "figure": "train_avg_delivery_time",
+    "collision_exit": 0,
+    "text_exit": 0
+  },
+  {
+    "figure": "train_avg_queue_length",
+    "collision_exit": 0,
+    "text_exit": 0
+  },
+  {
+    "figure": "train_avg_reward",
+    "collision_exit": 0,
+    "text_exit": 0
+  },
+  {
+    "figure": "train_delivery_rate",
+    "collision_exit": 0,
+    "text_exit": 0
+  },
+  {
+    "figure": "train_max_queue_length",
+    "collision_exit": 0,
+    "text_exit": 0
+  },
+  {
+    "figure": "train_max_queue_length_difference_vs_dqn",
+    "collision_exit": 0,
+    "text_exit": 0
+  },
+  {
+    "figure": "train_node_congestion",
+    "collision_exit": 0,
+    "text_exit": 0
+  },
+  {
+    "figure": "train_node_congestion_difference_vs_dqn",
+    "collision_exit": 0,
+    "text_exit": 0
+  },
+  {
+    "figure": "train_output_change",
+    "collision_exit": 0,
+    "text_exit": 0
+  },
+  {
+    "figure": "train_rejection_rate",
+    "collision_exit": 0,
+    "text_exit": 0
+  },
+  {
+    "figure": "train_total_reward",
+    "collision_exit": 0,
+    "text_exit": 0
+  }
+]

@@ -1,0 +1,4 @@
+﻿variant,neighbor_insensitive,current_insensitive
+one_no_self,65,198
+two_no_self,198,50
+two_self_residual,130,73

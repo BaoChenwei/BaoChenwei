@@ -1,0 +1,6 @@
+{
+  "gat_use_queue_restored": 1,
+  "two_queue_features_per_node": true,
+  "disabled_queue_setting_rejected": true,
+  "retained_checkpoint_q_values_unchanged": true
+}

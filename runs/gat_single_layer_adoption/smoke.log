@@ -1,0 +1,86 @@
+
+================================================================================
+设备信息 (Device Information)
+================================================================================
+PyTorch版本: 2.6.0+cu124
+PyTorch编译的CUDA版本: 12.4
+✓ nvidia-smi可用（NVIDIA驱动已安装）
+  系统CUDA版本: | NVIDIA-SMI 572.83                 Driver Version: 572.83         CUDA Version: 12.8     |
+
+✗ CUDA可用: 否
+使用设备: CPU
+CPU线程数: 1
+
+诊断信息:
+  PyTorch无法检测到CUDA
+  PyTorch版本: 2.6.0+cu124, CUDA版本: 12.4
+    系统CUDA版本: | NVIDIA-SMI 572.83                 Driver Version: 572.83         CUDA Version: 12.8     |
+
+环境变量 CUDA_VISIBLE_DEVICES: 
+  ⚠️  警告: CUDA_VISIBLE_DEVICES设置为空，GPU已被禁用
+================================================================================
+
+  已设置中文字体: SimSun
+  已设置英文字体: Times New Roman
+
+================================================================================
+开始运行算法: GAT-DDQN
+================================================================================
+
+训练结果将保存到: GAT-DDQN_20261203_015035.csv
+Environment reset
+  网络节点数: 8
+  批次大小: 2
+  GAT网络内存估算: ~0.00 MB (邻接矩阵)
+  邻接矩阵形状: (8, 8), 节点数: 8
+  初始化奖励计算成功
+
+开始训练 GAT-DDQN...
+  配置信息:
+    - 训练轮数: 2
+    - 每轮最大时间步: 40
+    - 网络节点数: 8
+    - 批次大小: 2
+    - 使用GAT: 1
+    - GAT网络数量: 8 (每个节点一个)
+    - 预计每个时间步耗时: 可能较长（取决于网络规模）
+    - 计算设备: CPU
+---------- GAT-DDQN Episode: 1/2 ----------
+  Episode 1 开始时间: 01:50:38
+  Time step    1/40 | 已用时间: 0.0s | 交付:     0 | Epsilon: 0.7000
+  开始执行第一个时间步的 updateWhole...
+  Time step    5/40 | 已用时间: 0.1s | 交付:     7 | Epsilon: 0.7000
+  Time step   10/40 | 已用时间: 0.2s | 交付:    14 | Epsilon: 0.7000
+  Time step   15/40 | 已用时间: 0.2s | 交付:    16 | Epsilon: 0.7000
+  Time step   20/40 | 已用时间: 0.3s | 交付:    17 | Epsilon: 0.7000
+  Time step   25/40 | 已用时间: 0.4s | 交付:    19 | Epsilon: 0.7000
+  Time step   30/40 | 已用时间: 0.5s | 交付:    19 | Epsilon: 0.7000
+完成！在 32 个时间步内完成
+  Episode 1 完成时间: 01:50:38 | 耗时: 0.49 秒 (0.01 分钟)
+  回合累计奖励: 5544.00 | 平均转发奖励: 62.2921
+avg deliv time: 14.45
+Episode 1 | 交付: 20/20 | 平均交付时间: 14.45 步 | Epsilon: 0.700000
+Environment reset
+---------- GAT-DDQN Episode: 2/2 ----------
+  Episode 2 开始时间: 01:50:38
+  Time step    1/40 | 已用时间: 0.0s | 交付:     0 | Epsilon: 0.6790
+  开始执行第一个时间步的 updateWhole...
+  Time step    5/40 | 已用时间: 0.1s | 交付:    17 | Epsilon: 0.6790
+  Time step   10/40 | 已用时间: 0.1s | 交付:    19 | Epsilon: 0.6790
+完成！在 11 个时间步内完成
+  Episode 2 完成时间: 01:50:38 | 耗时: 0.17 秒 (0.00 分钟)
+  回合累计奖励: 3679.00 | 平均转发奖励: 96.8158
+avg deliv time: 5.75
+Episode 2 | 交付: 20/20 | 平均交付时间: 5.75 步 | Epsilon: 0.679000
+Environment reset
+
+GAT-DDQN 训练完成！
+
+开始测试 GAT-DDQN...
+负载测试记录将保存到: D:\Intelligent-Inter-Satellite-Routing-main\DDQN-Project-Doctor\runs\gat_single_layer_adoption\workspace\GAT-DDQN_test_20261203_015035.csv
+  测试负载: 8
+Environment reset
+  测试负载: 16
+Environment reset
+GAT-DDQN 测试完成！
+

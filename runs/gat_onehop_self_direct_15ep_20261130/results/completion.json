@@ -1,0 +1,12 @@
+{
+  "elapsed_seconds": 274.22303557395935,
+  "root_settings_unchanged": true,
+  "complete": true,
+  "functional_checks_passed": 41,
+  "training_records": 360,
+  "test_records": 216,
+  "tested_source_matches_project": true,
+  "reference_training_prefix_matches": 21,
+  "previous_scenarios_match": 33,
+  "new_variant_flags_verified": true
+}

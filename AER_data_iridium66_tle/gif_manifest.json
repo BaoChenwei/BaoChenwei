@@ -1,0 +1,266 @@
+{
+  "gif": "iridium66_120s_1hour.gif",
+  "simulation_duration_seconds": 3600,
+  "snapshot_interval_seconds": 120,
+  "frames": 31,
+  "frame_duration_ms": 700,
+  "playback_duration_seconds": 21.7,
+  "camera_azimuth_degrees": 35,
+  "camera_elevation_degrees": 22,
+  "projection": "Orthographic TEME, spherical Earth occlusion; GMST using UTC as UT1",
+  "width": 1512,
+  "height": 1400,
+  "background": "space",
+  "node_color": "#39ff14",
+  "labels": "Centered inside satellite circles",
+  "frame_details": [
+    {
+      "filename": "result1.csv",
+      "elapsed_seconds": 0,
+      "candidate_links": 307,
+      "added": 0,
+      "removed": 0,
+      "visible_nodes": 49
+    },
+    {
+      "filename": "result2.csv",
+      "elapsed_seconds": 120,
+      "candidate_links": 309,
+      "added": 17,
+      "removed": 15,
+      "visible_nodes": 47
+    },
+    {
+      "filename": "result3.csv",
+      "elapsed_seconds": 240,
+      "candidate_links": 306,
+      "added": 24,
+      "removed": 27,
+      "visible_nodes": 47
+    },
+    {
+      "filename": "result4.csv",
+      "elapsed_seconds": 360,
+      "candidate_links": 304,
+      "added": 13,
+      "removed": 15,
+      "visible_nodes": 50
+    },
+    {
+      "filename": "result5.csv",
+      "elapsed_seconds": 480,
+      "candidate_links": 309,
+      "added": 29,
+      "removed": 24,
+      "visible_nodes": 49
+    },
+    {
+      "filename": "result6.csv",
+      "elapsed_seconds": 600,
+      "candidate_links": 305,
+      "added": 14,
+      "removed": 18,
+      "visible_nodes": 50
+    },
+    {
+      "filename": "result7.csv",
+      "elapsed_seconds": 720,
+      "candidate_links": 317,
+      "added": 28,
+      "removed": 16,
+      "visible_nodes": 47
+    },
+    {
+      "filename": "result8.csv",
+      "elapsed_seconds": 840,
+      "candidate_links": 307,
+      "added": 18,
+      "removed": 28,
+      "visible_nodes": 50
+    },
+    {
+      "filename": "result9.csv",
+      "elapsed_seconds": 960,
+      "candidate_links": 312,
+      "added": 20,
+      "removed": 15,
+      "visible_nodes": 48
+    },
+    {
+      "filename": "result10.csv",
+      "elapsed_seconds": 1080,
+      "candidate_links": 304,
+      "added": 22,
+      "removed": 30,
+      "visible_nodes": 49
+    },
+    {
+      "filename": "result11.csv",
+      "elapsed_seconds": 1200,
+      "candidate_links": 308,
+      "added": 16,
+      "removed": 12,
+      "visible_nodes": 49
+    },
+    {
+      "filename": "result12.csv",
+      "elapsed_seconds": 1320,
+      "candidate_links": 307,
+      "added": 25,
+      "removed": 26,
+      "visible_nodes": 47
+    },
+    {
+      "filename": "result13.csv",
+      "elapsed_seconds": 1440,
+      "candidate_links": 304,
+      "added": 14,
+      "removed": 17,
+      "visible_nodes": 50
+    },
+    {
+      "filename": "result14.csv",
+      "elapsed_seconds": 1560,
+      "candidate_links": 312,
+      "added": 28,
+      "removed": 20,
+      "visible_nodes": 49
+    },
+    {
+      "filename": "result15.csv",
+      "elapsed_seconds": 1680,
+      "candidate_links": 307,
+      "added": 17,
+      "removed": 22,
+      "visible_nodes": 50
+    },
+    {
+      "filename": "result16.csv",
+      "elapsed_seconds": 1800,
+      "candidate_links": 315,
+      "added": 26,
+      "removed": 18,
+      "visible_nodes": 47
+    },
+    {
+      "filename": "result17.csv",
+      "elapsed_seconds": 1920,
+      "candidate_links": 306,
+      "added": 18,
+      "removed": 27,
+      "visible_nodes": 49
+    },
+    {
+      "filename": "result18.csv",
+      "elapsed_seconds": 2040,
+      "candidate_links": 309,
+      "added": 17,
+      "removed": 14,
+      "visible_nodes": 48
+    },
+    {
+      "filename": "result19.csv",
+      "elapsed_seconds": 2160,
+      "candidate_links": 304,
+      "added": 24,
+      "removed": 29,
+      "visible_nodes": 49
+    },
+    {
+      "filename": "result20.csv",
+      "elapsed_seconds": 2280,
+      "candidate_links": 304,
+      "added": 14,
+      "removed": 14,
+      "visible_nodes": 49
+    },
+    {
+      "filename": "result21.csv",
+      "elapsed_seconds": 2400,
+      "candidate_links": 309,
+      "added": 28,
+      "removed": 23,
+      "visible_nodes": 47
+    },
+    {
+      "filename": "result22.csv",
+      "elapsed_seconds": 2520,
+      "candidate_links": 305,
+      "added": 14,
+      "removed": 18,
+      "visible_nodes": 50
+    },
+    {
+      "filename": "result23.csv",
+      "elapsed_seconds": 2640,
+      "candidate_links": 315,
+      "added": 28,
+      "removed": 18,
+      "visible_nodes": 48
+    },
+    {
+      "filename": "result24.csv",
+      "elapsed_seconds": 2760,
+      "candidate_links": 307,
+      "added": 18,
+      "removed": 26,
+      "visible_nodes": 50
+    },
+    {
+      "filename": "result25.csv",
+      "elapsed_seconds": 2880,
+      "candidate_links": 311,
+      "added": 20,
+      "removed": 16,
+      "visible_nodes": 47
+    },
+    {
+      "filename": "result26.csv",
+      "elapsed_seconds": 3000,
+      "candidate_links": 304,
+      "added": 22,
+      "removed": 29,
+      "visible_nodes": 49
+    },
+    {
+      "filename": "result27.csv",
+      "elapsed_seconds": 3120,
+      "candidate_links": 307,
+      "added": 16,
+      "removed": 13,
+      "visible_nodes": 50
+    },
+    {
+      "filename": "result28.csv",
+      "elapsed_seconds": 3240,
+      "candidate_links": 307,
+      "added": 25,
+      "removed": 25,
+      "visible_nodes": 49
+    },
+    {
+      "filename": "result29.csv",
+      "elapsed_seconds": 3360,
+      "candidate_links": 304,
+      "added": 14,
+      "removed": 17,
+      "visible_nodes": 49
+    },
+    {
+      "filename": "result30.csv",
+      "elapsed_seconds": 3480,
+      "candidate_links": 313,
+      "added": 29,
+      "removed": 20,
+      "visible_nodes": 47
+    },
+    {
+      "filename": "result31.csv",
+      "elapsed_seconds": 3600,
+      "candidate_links": 307,
+      "added": 16,
+      "removed": 22,
+      "visible_nodes": 51
+    }
+  ]
+}

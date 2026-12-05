@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "snapshots_checked": 31,
+  "time_interval_s": 120,
+  "duration_s": 3600,
+  "all_csv_hashes_valid": true,
+  "all_links_match_saved_positions_and_geometry": true,
+  "all_snapshots_connected": true,
+  "maximum_csv_distance_rounding_error_m": 5.00120222568512e-07,
+  "first_10_minutes_match_previous_data": true,
+  "first_transition": {
+    "from": "result1.csv",
+    "to": "result2.csv",
+    "added": 17,
+    "removed": 15,
+    "changed_distances": 292
+  }
+}

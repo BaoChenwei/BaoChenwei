@@ -1,0 +1,252 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-12-02">
+    <creator>NetworkX 3.5</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="8" title="num_traversed" type="long" />
+      <attribute id="9" title="edge_delay" type="long" />
+      <attribute id="10" title="sine_state" type="double" />
+      <attribute id="11" title="initial_weight" type="long" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="max_send_capacity" type="long" />
+      <attribute id="1" title="max_receive_capacity" type="long" />
+      <attribute id="2" title="congestion_measure" type="long" />
+      <attribute id="3" title="receiving_queue" type="string" />
+      <attribute id="4" title="sending_queue" type="string" />
+      <attribute id="5" title="max_queue_len" type="long" />
+      <attribute id="6" title="avg_q_len_array" type="long" />
+      <attribute id="7" title="growth" type="long" />
+    </attributes>
+    <nodes>
+      <node id="0" label="0">
+        <attvalues>
+          <attvalue for="0" value="20" />
+          <attvalue for="1" value="75" />
+          <attvalue for="2" value="75" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+        </attvalues>
+      </node>
+      <node id="1" label="1">
+        <attvalues>
+          <attvalue for="0" value="20" />
+          <attvalue for="1" value="75" />
+          <attvalue for="2" value="75" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+        </attvalues>
+      </node>
+      <node id="2" label="2">
+        <attvalues>
+          <attvalue for="0" value="20" />
+          <attvalue for="1" value="75" />
+          <attvalue for="2" value="75" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+        </attvalues>
+      </node>
+      <node id="3" label="3">
+        <attvalues>
+          <attvalue for="0" value="20" />
+          <attvalue for="1" value="75" />
+          <attvalue for="2" value="75" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+        </attvalues>
+      </node>
+      <node id="4" label="4">
+        <attvalues>
+          <attvalue for="0" value="20" />
+          <attvalue for="1" value="75" />
+          <attvalue for="2" value="75" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+        </attvalues>
+      </node>
+      <node id="5" label="5">
+        <attvalues>
+          <attvalue for="0" value="20" />
+          <attvalue for="1" value="75" />
+          <attvalue for="2" value="75" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+        </attvalues>
+      </node>
+      <node id="6" label="6">
+        <attvalues>
+          <attvalue for="0" value="20" />
+          <attvalue for="1" value="75" />
+          <attvalue for="2" value="75" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+        </attvalues>
+      </node>
+      <node id="7" label="7">
+        <attvalues>
+          <attvalue for="0" value="20" />
+          <attvalue for="1" value="75" />
+          <attvalue for="2" value="75" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="0" target="1" id="0">
+        <attvalues>
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="7" />
+          <attvalue for="10" value="1.99706158010235" />
+          <attvalue for="11" value="7" />
+        </attvalues>
+      </edge>
+      <edge source="0" target="6" id="1">
+        <attvalues>
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="5" />
+          <attvalue for="10" value="0.5109929167018366" />
+          <attvalue for="11" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="0" target="3" id="2">
+        <attvalues>
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="5" />
+          <attvalue for="10" value="0.6581857487471164" />
+          <attvalue for="11" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="0" target="2" id="3">
+        <attvalues>
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="2.2048335409014705" />
+          <attvalue for="11" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="0" target="4" id="4">
+        <attvalues>
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="10" />
+          <attvalue for="10" value="2.0358632055569297" />
+          <attvalue for="11" value="10" />
+        </attvalues>
+      </edge>
+      <edge source="1" target="6" id="5">
+        <attvalues>
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="9" />
+          <attvalue for="10" value="1.994843125388907" />
+          <attvalue for="11" value="9" />
+        </attvalues>
+      </edge>
+      <edge source="1" target="7" id="6">
+        <attvalues>
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="8" />
+          <attvalue for="10" value="2.2906193919762665" />
+          <attvalue for="11" value="8" />
+        </attvalues>
+      </edge>
+      <edge source="1" target="3" id="7">
+        <attvalues>
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="2" />
+          <attvalue for="10" value="1.4522332855983267" />
+          <attvalue for="11" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="1" target="4" id="8">
+        <attvalues>
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="3.1086792889154844" />
+          <attvalue for="11" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="2" target="3" id="9">
+        <attvalues>
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="10" />
+          <attvalue for="10" value="2.161924553094061" />
+          <attvalue for="11" value="10" />
+        </attvalues>
+      </edge>
+      <edge source="2" target="4" id="10">
+        <attvalues>
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="2.150779101452669" />
+          <attvalue for="11" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="3" target="4" id="11">
+        <attvalues>
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="0" />
+          <attvalue for="10" value="0.7195757402013365" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="3" target="6" id="12">
+        <attvalues>
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="0" />
+          <attvalue for="10" value="2.5291259735061593" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="3" target="5" id="13">
+        <attvalues>
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="6" />
+          <attvalue for="10" value="0.8411327690309637" />
+          <attvalue for="11" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="4" target="7" id="14">
+        <attvalues>
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="2.868701739468765" />
+          <attvalue for="11" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="4" target="5" id="15">
+        <attvalues>
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="9" />
+          <attvalue for="10" value="2.7531900971704606" />
+          <attvalue for="11" value="9" />
+        </attvalues>
+      </edge>
+      <edge source="4" target="6" id="16">
+        <attvalues>
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="5" />
+          <attvalue for="10" value="0.6679859887586747" />
+          <attvalue for="11" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="5" target="6" id="17">
+        <attvalues>
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="7" />
+          <attvalue for="10" value="1.2429142738979466" />
+          <attvalue for="11" value="7" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

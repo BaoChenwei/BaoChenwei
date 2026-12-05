@@ -1,0 +1,451 @@
+[
+  {
+    "planes": 6,
+    "selected_satellites_per_plane": 12,
+    "selected_total": 72,
+    "max_gap_error_deg": 2.0628096411051615,
+    "max_grid_error_deg": 2.1687372809934686,
+    "gap_min_deg": 57.93719035889484,
+    "gap_max_deg": 61.98505415476912,
+    "groups": [
+      {
+        "id": "P005",
+        "available_members": 20,
+        "raan_deg": 9.757543715080693
+      },
+      {
+        "id": "P035",
+        "available_members": 27,
+        "raan_deg": 71.67793016142322
+      },
+      {
+        "id": "P068",
+        "available_members": 30,
+        "raan_deg": 133.66298431619234
+      },
+      {
+        "id": "P099",
+        "available_members": 25,
+        "raan_deg": 191.74167323948006
+      },
+      {
+        "id": "P126",
+        "available_members": 18,
+        "raan_deg": 249.6788635983749
+      },
+      {
+        "id": "P147",
+        "available_members": 12,
+        "raan_deg": 309.3649199015187
+      }
+    ]
+  },
+  {
+    "planes": 6,
+    "selected_satellites_per_plane": 16,
+    "selected_total": 96,
+    "max_gap_error_deg": 7.886380574860141,
+    "max_grid_error_deg": 3.9495093369813503,
+    "gap_min_deg": 55.737917398337856,
+    "gap_max_deg": 67.88638057486014,
+    "groups": [
+      {
+        "id": "P011",
+        "available_members": 19,
+        "raan_deg": 21.617883709082715
+      },
+      {
+        "id": "P041",
+        "available_members": 32,
+        "raan_deg": 81.712678563962
+      },
+      {
+        "id": "P071",
+        "available_members": 33,
+        "raan_deg": 141.7874922581361
+      },
+      {
+        "id": "P105",
+        "available_members": 31,
+        "raan_deg": 201.7704101457167
+      },
+      {
+        "id": "P129",
+        "available_members": 16,
+        "raan_deg": 257.9935857358847
+      },
+      {
+        "id": "P154",
+        "available_members": 16,
+        "raan_deg": 325.87996631074486
+      }
+    ]
+  },
+  {
+    "planes": 6,
+    "selected_satellites_per_plane": 20,
+    "selected_total": 120,
+    "max_gap_error_deg": 26.141940646002013,
+    "max_grid_error_deg": 13.076477811357336,
+    "gap_min_deg": 41.9939545792563,
+    "gap_max_deg": 86.14194064600201,
+    "groups": [
+      {
+        "id": "P005",
+        "available_members": 20,
+        "raan_deg": 9.757543715080693
+      },
+      {
+        "id": "P036",
+        "available_members": 30,
+        "raan_deg": 73.63370163946156
+      },
+      {
+        "id": "P069",
+        "available_members": 42,
+        "raan_deg": 135.63312720013084
+      },
+      {
+        "id": "P100",
+        "available_members": 25,
+        "raan_deg": 193.8043731094188
+      },
+      {
+        "id": "P122",
+        "available_members": 24,
+        "raan_deg": 241.6216484898224
+      },
+      {
+        "id": "P155",
+        "available_members": 22,
+        "raan_deg": 327.7635891358244
+      }
+    ]
+  },
+  {
+    "planes": 6,
+    "selected_satellites_per_plane": 25,
+    "selected_total": 150,
+    "max_gap_error_deg": 36.36244229799314,
+    "max_grid_error_deg": 28.12177721164312,
+    "gap_min_deg": 31.832519163002296,
+    "gap_max_deg": 96.36244229799314,
+    "groups": [
+      {
+        "id": "P023",
+        "available_members": 30,
+        "raan_deg": 55.85853134477471
+      },
+      {
+        "id": "P043",
+        "available_members": 34,
+        "raan_deg": 87.691050507777
+      },
+      {
+        "id": "P075",
+        "available_members": 33,
+        "raan_deg": 149.64416245722163
+      },
+      {
+        "id": "P107",
+        "available_members": 27,
+        "raan_deg": 205.84068512879801
+      },
+      {
+        "id": "P121",
+        "available_members": 25,
+        "raan_deg": 239.65060307982117
+      },
+      {
+        "id": "P159",
+        "available_members": 25,
+        "raan_deg": 336.0130453778143
+      }
+    ]
+  },
+  {
+    "planes": 8,
+    "selected_satellites_per_plane": 16,
+    "selected_total": 128,
+    "max_gap_error_deg": 22.88638057486014,
+    "max_grid_error_deg": 11.444304618036142,
+    "gap_min_deg": 33.96132390561547,
+    "gap_max_deg": 67.88638057486014,
+    "groups": [
+      {
+        "id": "P019",
+        "available_members": 19,
+        "raan_deg": 45.803675023074994
+      },
+      {
+        "id": "P044",
+        "available_members": 26,
+        "raan_deg": 89.79759829940834
+      },
+      {
+        "id": "P068",
+        "available_members": 30,
+        "raan_deg": 133.66298431619234
+      },
+      {
+        "id": "P091",
+        "available_members": 23,
+        "raan_deg": 177.51487234845865
+      },
+      {
+        "id": "P114",
+        "available_members": 25,
+        "raan_deg": 223.61733640499654
+      },
+      {
+        "id": "P129",
+        "available_members": 16,
+        "raan_deg": 257.9935857358847
+      },
+      {
+        "id": "P154",
+        "available_members": 16,
+        "raan_deg": 325.87996631074486
+      },
+      {
+        "id": "P171",
+        "available_members": 20,
+        "raan_deg": 359.84129021636033
+      }
+    ]
+  },
+  {
+    "planes": 8,
+    "selected_satellites_per_plane": 20,
+    "selected_total": 160,
+    "max_gap_error_deg": 41.14194064600201,
+    "max_grid_error_deg": 20.571273092412184,
+    "gap_min_deg": 25.851916070671507,
+    "gap_max_deg": 86.14194064600201,
+    "groups": [
+      {
+        "id": "P020",
+        "available_members": 23,
+        "raan_deg": 47.659847555267184
+      },
+      {
+        "id": "P041",
+        "available_members": 32,
+        "raan_deg": 81.712678563962
+      },
+      {
+        "id": "P064",
+        "available_members": 26,
+        "raan_deg": 127.1069366201703
+      },
+      {
+        "id": "P090",
+        "available_members": 20,
+        "raan_deg": 175.66267393199502
+      },
+      {
+        "id": "P111",
+        "available_members": 23,
+        "raan_deg": 215.7697324191509
+      },
+      {
+        "id": "P122",
+        "available_members": 24,
+        "raan_deg": 241.6216484898224
+      },
+      {
+        "id": "P155",
+        "available_members": 22,
+        "raan_deg": 327.7635891358244
+      },
+      {
+        "id": "P171",
+        "available_members": 20,
+        "raan_deg": 359.84129021636033
+      }
+    ]
+  },
+  {
+    "planes": 8,
+    "selected_satellites_per_plane": 25,
+    "selected_total": 200,
+    "max_gap_error_deg": 51.36244229799314,
+    "max_grid_error_deg": 25.69637818319063,
+    "gap_min_deg": 7.421500226617525,
+    "gap_max_deg": 96.36244229799314,
+    "groups": [
+      {
+        "id": "P023",
+        "available_members": 30,
+        "raan_deg": 55.85853134477471
+      },
+      {
+        "id": "P042",
+        "available_members": 34,
+        "raan_deg": 85.69029540036298
+      },
+      {
+        "id": "P064",
+        "available_members": 26,
+        "raan_deg": 127.1069366201703
+      },
+      {
+        "id": "P095",
+        "available_members": 25,
+        "raan_deg": 185.75556788574056
+      },
+      {
+        "id": "P114",
+        "available_members": 25,
+        "raan_deg": 223.61733640499654
+      },
+      {
+        "id": "P121",
+        "available_members": 25,
+        "raan_deg": 239.65060307982117
+      },
+      {
+        "id": "P159",
+        "available_members": 25,
+        "raan_deg": 336.0130453778143
+      },
+      {
+        "id": "P162",
+        "available_members": 25,
+        "raan_deg": 343.43454560443183
+      }
+    ]
+  },
+  {
+    "planes": 10,
+    "selected_satellites_per_plane": 20,
+    "selected_total": 200,
+    "max_gap_error_deg": 50.14194064600201,
+    "max_grid_error_deg": 25.073790384956965,
+    "gap_min_deg": 8.24945624198989,
+    "gap_max_deg": 86.14194064600201,
+    "groups": [
+      {
+        "id": "P005",
+        "available_members": 20,
+        "raan_deg": 9.757543715080693
+      },
+      {
+        "id": "P021",
+        "available_members": 22,
+        "raan_deg": 49.59509495483499
+      },
+      {
+        "id": "P042",
+        "available_members": 34,
+        "raan_deg": 85.69029540036298
+      },
+      {
+        "id": "P061",
+        "available_members": 25,
+        "raan_deg": 121.76357493572145
+      },
+      {
+        "id": "P083",
+        "available_members": 21,
+        "raan_deg": 161.73477335239468
+      },
+      {
+        "id": "P100",
+        "available_members": 25,
+        "raan_deg": 193.8043731094188
+      },
+      {
+        "id": "P115",
+        "available_members": 20,
+        "raan_deg": 225.78245105163927
+      },
+      {
+        "id": "P122",
+        "available_members": 24,
+        "raan_deg": 241.6216484898224
+      },
+      {
+        "id": "P155",
+        "available_members": 22,
+        "raan_deg": 327.7635891358244
+      },
+      {
+        "id": "P159",
+        "available_members": 25,
+        "raan_deg": 336.0130453778143
+      }
+    ]
+  },
+  {
+    "planes": 12,
+    "selected_satellites_per_plane": 12,
+    "selected_total": 144,
+    "max_gap_error_deg": 15.634140660719595,
+    "max_grid_error_deg": 7.8243230937463295,
+    "gap_min_deg": 20.392231557329183,
+    "gap_max_deg": 45.634140660719595,
+    "groups": [
+      {
+        "id": "P001",
+        "available_members": 19,
+        "raan_deg": 1.7820646747716644
+      },
+      {
+        "id": "P014",
+        "available_members": 12,
+        "raan_deg": 31.715204628880006
+      },
+      {
+        "id": "P027",
+        "available_members": 32,
+        "raan_deg": 61.787069497145644
+      },
+      {
+        "id": "P044",
+        "available_members": 26,
+        "raan_deg": 89.79759829940834
+      },
+      {
+        "id": "P061",
+        "available_members": 25,
+        "raan_deg": 121.76357493572145
+      },
+      {
+        "id": "P077",
+        "available_members": 29,
+        "raan_deg": 151.7459386713153
+      },
+      {
+        "id": "P093",
+        "available_members": 22,
+        "raan_deg": 181.86137735019693
+      },
+      {
+        "id": "P109",
+        "available_members": 12,
+        "raan_deg": 210.01231828143926
+      },
+      {
+        "id": "P122",
+        "available_members": 24,
+        "raan_deg": 241.6216484898224
+      },
+      {
+        "id": "P131",
+        "available_members": 13,
+        "raan_deg": 263.7307792407991
+      },
+      {
+        "id": "P147",
+        "available_members": 12,
+        "raan_deg": 309.3649199015187
+      },
+      {
+        "id": "P156",
+        "available_members": 14,
+        "raan_deg": 329.7571514588479
+      }
+    ]
+  }
+]

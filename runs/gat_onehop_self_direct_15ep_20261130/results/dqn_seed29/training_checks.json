@@ -1,0 +1,12 @@
+{
+  "all_destination_networks_updated": true,
+  "evaluation_weights_unchanged": true,
+  "evaluation_dropout_disabled": true,
+  "edge_attention_coefficients": [],
+  "parameter_count": 1236,
+  "observation_hops": null,
+  "attention_self_loops": 0,
+  "direct_state_branch": 0,
+  "mean_observed_nodes": null,
+  "mean_observed_edges": null
+}

@@ -1,0 +1,111 @@
+
+================================================================================
+设备信息 (Device Information)
+================================================================================
+PyTorch版本: 2.6.0+cu124
+PyTorch编译的CUDA版本: 12.4
+✓ nvidia-smi可用（NVIDIA驱动已安装）
+  系统CUDA版本: | NVIDIA-SMI 572.83                 Driver Version: 572.83         CUDA Version: 12.8     |
+
+✗ CUDA可用: 否
+使用设备: CPU
+CPU线程数: 16
+
+诊断信息:
+  PyTorch无法检测到CUDA
+  PyTorch版本: 2.6.0+cu124, CUDA版本: 12.4
+    系统CUDA版本: | NVIDIA-SMI 572.83                 Driver Version: 572.83         CUDA Version: 12.8     |
+
+环境变量 CUDA_VISIBLE_DEVICES: 未设置
+================================================================================
+
+  已设置中文字体: SimSun
+  已设置英文字体: Times New Roman
+================================================================================
+算法对比系统
+将依次运行: GAT-Dueling-DDQN
+================================================================================
+开始时间: 2026-12-04 00:40:16
+启用优先级经验回放（TD误差采样）
+
+================================================================================
+开始运行算法: GAT-Dueling-DDQN
+================================================================================
+
+训练结果将保存到: GAT-Dueling-DDQN_20261204_004016.csv
+Environment reset
+  网络节点数: 66
+  批次大小: 4
+  GAT网络内存估算: ~0.02 MB (邻接矩阵)
+  邻接矩阵形状: (66, 66), 节点数: 66
+  初始化奖励计算成功
+
+开始训练 GAT-Dueling-DDQN...
+  配置信息:
+    - 训练轮数: 2
+    - 每轮最大时间步: 5
+    - 网络节点数: 66
+    - 批次大小: 4
+    - 使用GAT: 1
+    - GAT网络数量: 66 (每个节点一个)
+    - 预计每个时间步耗时: 可能较长（取决于网络规模）
+    - 计算设备: CPU
+---------- GAT-Dueling-DDQN Episode: 1/2 ----------
+  Episode 1 开始时间: 00:40:18
+  Time step    1/5 | 已用时间: 0.0s | 交付:     0 | Epsilon: 0.7000
+  开始执行第一个时间步的 updateWhole...
+  Time step    5/5 | 已用时间: 0.7s | 交付:     2 | Epsilon: 0.7000
+  Episode 1 完成时间: 00:40:19 | 耗时: 0.94 秒 (0.02 分钟)
+  回合累计奖励: 8438.00 | 平均转发奖励: 38.1810
+avg deliv time: 7.0
+Episode 1 | 交付: 3/250 | 平均交付时间: 7.00 步 | Epsilon: 0.700000
+Environment reset
+---------- GAT-Dueling-DDQN Episode: 2/2 ----------
+  Episode 2 开始时间: 00:40:19
+  Time step    1/5 | 已用时间: 0.0s | 交付:     0 | Epsilon: 0.6790
+  开始执行第一个时间步的 updateWhole...
+  Time step    5/5 | 已用时间: 1.5s | 交付:     3 | Epsilon: 0.6790
+  Episode 2 完成时间: 00:40:21 | 耗时: 1.88 秒 (0.03 分钟)
+  回合累计奖励: 7780.00 | 平均转发奖励: 37.5845
+avg deliv time: 12.333333333333334
+Episode 2 | 交付: 3/250 | 平均交付时间: 12.33 步 | Epsilon: 0.679000
+Environment reset
+
+GAT-Dueling-DDQN 训练完成！
+
+开始测试 GAT-Dueling-DDQN...
+负载测试记录将保存到: D:\Intelligent-Inter-Satellite-Routing-main\DDQN-Project-Doctor\runs\gat_dueling_per_validation_20261204\workspace\GAT-Dueling-DDQN_test_20261204_004016.csv
+  测试负载: 100
+Environment reset
+  测试负载: 150
+Environment reset
+GAT-Dueling-DDQN 测试完成！
+
+
+生成对比图表...
+  ✓ 平均交付时间对比图已保存: comparison_avg_deliv_20261204_004016.png
+  ✓ 最大队列长度对比图已保存: comparison_maxNumPkts_20261204_004016.png
+  ✓ 算法对比：平均队列长度 vs 网络负载已保存: comparison_avg_q_len_20261204_004016.png
+  ✓ 算法对比：节点拥塞率 vs 网络负载已保存: comparison_avg_perc_at_capacity_20261204_004016.png
+  ✓ 算法对比：拒绝率 vs 网络负载已保存: comparison_rejection_rate_20261204_004016.png
+  ✓ 平均决策时间对比图已保存: comparison_decision_time_20261204_004016.png
+  ✓ 训练过程平均交付时间对比图已保存: comparison_train_avg_deliv_20261204_004016.png
+  ✓ 模型输出变化诊断图已保存: comparison_train_output_change_20261204_004016.png
+
+所有对比图表已生成完成！
+对比数据已保存到 comparison/ 目录（包含 .npy 和 .png 文件，时间戳: 20261204_004016）
+
+已恢复原始配置文件 Setting.json
+
+================================================================================
+算法对比完成！
+总耗时: 0.14 分钟 (8.29 秒)
+开始时间: 2026-12-04 00:40:16
+结束时间: 2026-12-04 00:40:24
+================================================================================
+
+简要对比结果（测试阶段平均交付时间）:
+  GAT-Dueling-DDQN: nan 时间步
+
+对比图表已保存到: plots/comparison/
+对比数据已保存到: plots/comparison/
